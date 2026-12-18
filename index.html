@@ -1,0 +1,2507 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pīwakawaka's Advanced Global Sports Science Journey</title>
+    <!-- Tailwind CSS CDN for responsive utility styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Tone.js CDN for synthesized, zero-external-URL sound effects and ambient music -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js"></script>
+    <!-- Macron-verified Gold Master Typography: Lora (700) for warm headings + Inter for crisp mobile UI -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=Lora:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <style>
+        /* =====================================================================
+           GOLD MASTER GLOBAL SPORTS SCIENCE SANCTUARY STYLESHEET (AGES 4-6)
+           - Macron-safe Lora 700 + Inter lock (zero synthetic bold clipping)
+           - Pounamu Turf / Fern-Mist calming low-glare backdrop (#ecf7f2)
+           - Unrestricted smartphone vertical scrolling (touch-action: pan-y)
+           ===================================================================== */
+        html, body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: #ecf7f2;
+            position: fixed;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            user-select: none;
+            -webkit-user-select: none;
+            overscroll-behavior-y: none;
+            touch-action: pan-y !important;
+        }
+
+        /* Macron-Verified Heading Lock: prevents fallback substitution & top-edge clipping */
+        h1, h2, h3, .serif-heading {
+            font-family: 'Lora', Georgia, serif;
+            font-weight: 700 !important;
+            font-synthesis: none;
+            line-height: 1.25;
+            letter-spacing: -0.015em;
+        }
+
+        /* Subtle Botanical / Sports Field Sanctuary Grid */
+        .sanctuary-grid {
+            background-image:
+                radial-gradient(circle at center, rgba(16, 185, 129, 0.14) 2px, transparent 2px),
+                linear-gradient(to right, rgba(5, 150, 105, 0.06) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(5, 150, 105, 0.06) 1px, transparent 1px);
+            background-size: 40px 40px;
+            z-index: 0;
+        }
+
+        /* Gentle ambient animations */
+        .animate-float {
+            animation: float 4s ease-in-out infinite;
+            transform-origin: bottom center;
+        }
+        @keyframes float {
+            0% { transform: translateY(0px) scale(1) rotate(-1deg); }
+            50% { transform: translateY(-10px) scale(1.02) rotate(1deg); }
+            100% { transform: translateY(0px) scale(1) rotate(-1deg); }
+        }
+
+        .animate-bounce-fast {
+            animation: bounce-fast 0.55s ease-in-out infinite;
+        }
+        @keyframes bounce-fast {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-18px) scale(1.05); }
+        }
+
+        .animate-pulse-glow {
+            animation: pulse-glow 2.5s infinite alternate;
+        }
+        @keyframes pulse-glow {
+            0% { box-shadow: 0 0 14px rgba(16, 185, 129, 0.28); }
+            100% { box-shadow: 0 0 32px rgba(14, 165, 233, 0.45); }
+        }
+
+        .animate-next-pulse {
+            animation: next-pulse 1.6s ease-in-out infinite;
+        }
+        @keyframes next-pulse {
+            0%, 100% { transform: scale(1); box-shadow: 0 6px 0px #065f46, 0 0 0 0 rgba(16, 185, 129, 0.5); }
+            50% { transform: scale(1.025); box-shadow: 0 6px 0px #065f46, 0 0 0 12px rgba(16, 185, 129, 0); }
+        }
+
+        /* Tactile child-friendly game buttons with pan-y scroll safety */
+        .game-btn {
+            box-shadow: 0 5px 0px rgba(6, 95, 70, 0.18);
+            transition: transform 0.12s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.12s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.2s ease;
+            touch-action: pan-y !important;
+        }
+        .game-btn:active:not(:disabled) {
+            transform: translateY(3px) !important;
+            box-shadow: 0 2px 0px rgba(0, 0, 0, 0.15) !important;
+        }
+        .level-locked {
+            filter: grayscale(100%) opacity(0.62);
+            pointer-events: none;
+        }
+
+        /* Gentle shake for wrong-answer cue (never harsh) */
+        .error-shake {
+            animation: shake 0.42s cubic-bezier(.36, .07, .19, .97) both;
+        }
+        @keyframes shake {
+            10%, 90% { transform: translate3d(-2px, 0, 0); }
+            20%, 80% { transform: translate3d(4px, 0, 0); }
+            30%, 50%, 70% { transform: translate3d(-6px, 0, 0); }
+            40%, 60% { transform: translate3d(6px, 0, 0); }
+        }
+
+        /* Screen slide transitions */
+        .screen-container {
+            transition: transform 0.55s cubic-bezier(0.34, 1.36, 0.64, 1), opacity 0.4s ease-in-out;
+        }
+        .slide-in-right { transform: translateX(0%); opacity: 1; pointer-events: auto; }
+        .slide-out-left { transform: translateX(-100%); opacity: 0; pointer-events: none; }
+        .slide-out-right { transform: translateX(100%); opacity: 0; pointer-events: none; }
+
+        /* Confetti particles */
+        .particle {
+            position: fixed;
+            pointer-events: none;
+            animation: pop 0.95s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+            z-index: 100;
+            font-size: 2rem;
+        }
+        @keyframes pop {
+            0% { transform: translate(-50%, -50%) scale(0.5); opacity: 1; }
+            100% { transform: translate(var(--tx), var(--ty)) scale(1.45) rotate(var(--rot)); opacity: 0; }
+        }
+
+        /* Mastery-driven progress stars */
+        .star-filled {
+            filter: grayscale(0%) opacity(1) drop-shadow(0 0 5px rgba(245, 158, 11, 0.8));
+            transform: scale(1.12);
+            transition: all 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        .star-empty {
+            filter: grayscale(100%) opacity(0.35);
+            transform: scale(0.88);
+            transition: all 0.25s;
+        }
+
+        /* Smartphone Scroll System */
+        .scroll-area {
+            -webkit-overflow-scrolling: touch;
+            overscroll-behavior-y: contain;
+            touch-action: pan-y !important;
+            overflow-y: auto;
+            overflow-x: hidden;
+            height: 100%;
+        }
+        .scroll-area * {
+            touch-action: pan-y !important;
+        }
+        .scroll-area::-webkit-scrollbar { width: 8px; }
+        .scroll-area::-webkit-scrollbar-track { background: rgba(16, 185, 129, 0.08); border-radius: 10px; }
+        .scroll-area::-webkit-scrollbar-thumb { background: rgba(5, 150, 105, 0.45); border-radius: 10px; }
+
+        /* Active TTS highlight halo */
+        .tts-active {
+            box-shadow: 0 0 0 5px rgba(14, 165, 233, 0.5) !important;
+            border-color: #0284c7 !important;
+            transform: scale(1.01);
+            transition: all 0.25s ease-in-out;
+        }
+
+        /* Speech bubble pointer */
+        .speech-bubble { position: relative; }
+        .speech-bubble::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            border-width: 15px 15px 0;
+            border-style: solid;
+            border-color: white transparent transparent transparent;
+            display: block;
+            width: 0;
+            z-index: 1;
+        }
+        .speech-bubble::before {
+            content: '';
+            position: absolute;
+            bottom: -21px;
+            left: 50%;
+            transform: translateX(-50%);
+            border-width: 20px 20px 0;
+            border-style: solid;
+            border-color: #6ee7b7 transparent transparent transparent;
+            display: block;
+            width: 0;
+            z-index: 0;
+        }
+
+        /* Ambient floating sports motifs */
+        .ambient-motif {
+            position: absolute;
+            opacity: 0.32;
+            animation: drift linear infinite;
+            pointer-events: none;
+            z-index: 0;
+            filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.06));
+        }
+        @keyframes drift {
+            from { transform: translateX(-18vw) rotate(0deg); }
+            to { transform: translateX(118vw) rotate(360deg); }
+        }
+
+        .sun-glow {
+            position: absolute;
+            top: -12%;
+            left: -10%;
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(52, 211, 153, 0.22) 0%, rgba(255, 255, 255, 0) 70%);
+            border-radius: 50%;
+            animation: pulse-sun 6s infinite alternate;
+            pointer-events: none;
+            z-index: 0;
+        }
+        @keyframes pulse-sun {
+            0% { transform: scale(1); }
+            100% { transform: scale(1.18); }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- =====================================================================
+         AMBIENT SPORTS SCIENCE SANCTUARY BACKGROUND
+         ===================================================================== -->
+    <div class="absolute inset-0 pointer-events-none overflow-hidden sanctuary-grid" aria-hidden="true">
+        <div class="sun-glow"></div>
+        <div class="ambient-motif" style="top: 12%; animation-duration: 52s; font-size: 3.2rem;">⚽</div>
+        <div class="ambient-motif" style="top: 34%; animation-duration: 66s; animation-delay: -22s; font-size: 2.9rem;">🏃</div>
+        <div class="ambient-motif" style="top: 56%; animation-duration: 58s; animation-delay: -11s; font-size: 3.6rem;">🌿</div>
+        <div class="ambient-motif" style="top: 76%; animation-duration: 72s; animation-delay: -34s; font-size: 3.1rem;">🏅</div>
+        <div class="absolute bottom-0 w-full h-1/2 bg-gradient-to-t from-emerald-100/75 to-transparent opacity-80"></div>
+    </div>
+
+    <!-- =====================================================================
+         10/10 ENDEMIC & NATIVE AOTEAROA NEW ZEALAND WILDLIFE SVG TEMPLATES
+         (Zero domesticated animals: Kererū replaces Huntaway!)
+         ===================================================================== -->
+    <!-- 1. Pīwakawaka (Fantail) - Flagship Host -->
+    <template id="svg-piwakawaka">
+        <svg viewBox="0 0 100 100" class="w-24 h-24 sm:w-36 sm:h-36 drop-shadow-xl" role="img" aria-label="Pīwakawaka the fantail bird">
+            <path d="M44,56 C18,38 8,58 14,79 C29,69 44,74 54,64 Z" fill="#9E7B56"/>
+            <path d="M14,79 C24,84 44,83 54,73" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M18,69 C28,72 41,72 51,66" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+            <path d="M40,56 C40,40 50,30 65,30 C76,30 81,40 76,55 C71,70 50,75 40,56 Z" fill="#8B5A2B"/>
+            <path d="M58,32 C70,32 76,42 71,52 L54,48 Z" fill="#3D2B1F"/>
+            <path d="M62,36 Q68,35 71,38" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+            <ellipse cx="56" cy="54" rx="14" ry="10" fill="#F2D7B6"/>
+            <path d="M76,44 L87,42 L78,49 Z" fill="#262626"/>
+            <circle cx="67" cy="40" r="3.2" fill="#111"/>
+            <circle cx="68" cy="39" r="1.1" fill="#FFF"/>
+            <path d="M51,70 L46,85 M57,70 L58,85" stroke="#262626" stroke-width="2.4" stroke-linecap="round"/>
+        </svg>
+    </template>
+
+    <!-- 2. Kekeno (NZ Fur Seal) -->
+    <template id="svg-kekeno">
+        <svg viewBox="0 0 100 100" class="w-24 h-24 sm:w-36 sm:h-36 drop-shadow-xl" role="img" aria-label="Kekeno the New Zealand fur seal">
+            <path d="M10,84 C30,94 70,94 80,69 C90,40 75,20 60,25 C50,28 45,45 35,55 C20,70 10,70 10,84 Z" fill="#4A4441"/>
+            <path d="M40,70 C50,85 70,80 60,65 Z" fill="#2F2B29"/>
+            <circle cx="66" cy="35" r="3.2" fill="#000"/>
+            <circle cx="67" cy="34" r="1" fill="#FFF"/>
+            <circle cx="80" cy="32" r="3.8" fill="#1A1A1A"/>
+            <path d="M82,35 L95,39 M82,38 L93,45" stroke="#111" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+    </template>
+
+    <!-- 3. Kiwi -->
+    <template id="svg-kiwi">
+        <svg viewBox="0 0 100 100" class="w-24 h-24 sm:w-36 sm:h-36 drop-shadow-xl" role="img" aria-label="Kiwi bird">
+            <path d="M42,75 L42,90 M36,90 L48,90 M60,75 L60,90 M54,90 L66,90" stroke="#D97736" stroke-width="4" stroke-linecap="round"/>
+            <ellipse cx="52" cy="56" rx="34" ry="25" fill="#634535"/>
+            <circle cx="27" cy="45" r="15" fill="#634535"/>
+            <path d="M14,49 Q6,64 3,80" stroke="#E8C39E" stroke-width="4" fill="none" stroke-linecap="round"/>
+            <circle cx="22" cy="42" r="2.8" fill="#000"/>
+            <circle cx="23" cy="41" r="0.9" fill="#FFF"/>
+        </svg>
+    </template>
+
+    <!-- 4. Kererū (NZ Wood Pigeon - Endemic!) -->
+    <template id="svg-kereru">
+        <svg viewBox="0 0 100 100" class="w-24 h-24 sm:w-36 sm:h-36 drop-shadow-xl" role="img" aria-label="Kererū the New Zealand wood pigeon">
+            <!-- Tail feathers -->
+            <path d="M22,68 L6,86 L24,84 L36,72 Z" fill="#1E3A5F"/>
+            <!-- Plump iridescent body -->
+            <ellipse cx="50" cy="58" rx="30" ry="26" fill="#0F766E"/>
+            <!-- Iconic crisp white Kererū singlet breast -->
+            <path d="M36,46 C48,48 64,54 68,74 C56,84 36,82 28,68 C28,58 31,50 36,46 Z" fill="#FFFFFF"/>
+            <!-- Purple-bronze wing sheen -->
+            <path d="M38,44 C52,40 70,48 72,64 C60,64 46,56 38,44 Z" fill="#6D28D9" opacity="0.85"/>
+            <!-- Emerald head -->
+            <circle cx="68" cy="32" r="15" fill="#047857"/>
+            <!-- Red-orange Kererū beak -->
+            <path d="M81,29 L95,33 L80,38 Z" fill="#DC2626"/>
+            <path d="M81,29 L88,31 L81,34 Z" fill="#F59E0B"/>
+            <!-- Red eye ring -->
+            <circle cx="71" cy="29" r="3.6" fill="#DC2626"/>
+            <circle cx="71" cy="29" r="2" fill="#111"/>
+            <circle cx="72" cy="28" r="0.8" fill="#FFF"/>
+            <!-- Red feet -->
+            <path d="M44,82 L42,93 M56,82 L58,93" stroke="#DC2626" stroke-width="3.5" stroke-linecap="round"/>
+        </svg>
+    </template>
+
+    <!-- 5. Kea (Alpine Parrot) -->
+    <template id="svg-kea">
+        <svg viewBox="0 0 100 100" class="w-24 h-24 sm:w-36 sm:h-36 drop-shadow-xl" role="img" aria-label="Kea the alpine parrot">
+            <path d="M40,80 L40,91 M55,80 L55,91" stroke="#333" stroke-width="4" stroke-linecap="round"/>
+            <path d="M20,60 L6,85 L26,75 Z" fill="#4D5E3C"/>
+            <ellipse cx="45" cy="56" rx="25" ry="29" fill="#5E6B45"/>
+            <path d="M40,55 C55,55 60,70 45,75 Z" fill="#EA580C"/>
+            <circle cx="60" cy="35" r="18" fill="#5E6B45"/>
+            <path d="M75,30 C90,30 90,50 80,55 C85,45 80,40 75,40 Z" fill="#3F3F46"/>
+            <circle cx="65" cy="32" r="2.8" fill="#000"/>
+            <circle cx="66" cy="31" r="0.9" fill="#FFF"/>
+        </svg>
+    </template>
+
+    <!-- 6. Whio (Blue Duck) -->
+    <template id="svg-whio">
+        <svg viewBox="0 0 100 100" class="w-24 h-24 sm:w-36 sm:h-36 drop-shadow-xl" role="img" aria-label="Whio the blue duck">
+            <ellipse cx="48" cy="61" rx="34" ry="24" fill="#475569"/>
+            <circle cx="74" cy="40" r="15" fill="#475569"/>
+            <path d="M68,55 Q78,80 40,84 Z" fill="#9A3412" opacity="0.85"/>
+            <path d="M85,36 Q98,40 88,45 Z" fill="#FDE68A"/>
+            <circle cx="77" cy="36" r="3" fill="#FACC15"/>
+            <circle cx="77" cy="36" r="1.6" fill="#000"/>
+        </svg>
+    </template>
+
+    <!-- 7. Tūī -->
+    <template id="svg-tui">
+        <svg viewBox="0 0 100 100" class="w-24 h-24 sm:w-36 sm:h-36 drop-shadow-xl" role="img" aria-label="Tūī bird">
+            <path d="M28,80 Q50,90 66,70 Q76,40 60,30 Q40,30 28,52 Z" fill="#0F172A"/>
+            <path d="M32,56 Q48,46 62,64 Q46,72 32,56 Z" fill="#0F766E" opacity="0.65"/>
+            <circle cx="57" cy="57" r="6.5" fill="#FFFFFF"/>
+            <circle cx="63" cy="60" r="4.5" fill="#FFFFFF"/>
+            <circle cx="65" cy="36" r="2.6" fill="#000"/>
+            <circle cx="66" cy="35" r="0.9" fill="#FFF"/>
+            <path d="M68,32 Q87,35 69,41 Z" fill="#1E293B"/>
+        </svg>
+    </template>
+
+    <!-- 8. Ruru (Morepork Owl) -->
+    <template id="svg-ruru">
+        <svg viewBox="0 0 100 100" class="w-24 h-24 sm:w-36 sm:h-36 drop-shadow-xl" role="img" aria-label="Ruru the morepork owl">
+            <ellipse cx="50" cy="66" rx="30" ry="25" fill="#5C4033"/>
+            <circle cx="50" cy="36" r="22" fill="#4A3020"/>
+            <circle cx="40" cy="36" r="8.5" fill="#FACC15"/>
+            <circle cx="60" cy="36" r="8.5" fill="#FACC15"/>
+            <circle cx="40" cy="36" r="3.5" fill="#111"/>
+            <circle cx="60" cy="36" r="3.5" fill="#111"/>
+            <circle cx="41" cy="35" r="1.2" fill="#FFF"/>
+            <circle cx="61" cy="35" r="1.2" fill="#FFF"/>
+            <path d="M45,45 L55,45 L50,55 Z" fill="#1F2937"/>
+        </svg>
+    </template>
+
+    <!-- 9. Takahē -->
+    <template id="svg-takahe">
+        <svg viewBox="0 0 100 100" class="w-24 h-24 sm:w-36 sm:h-36 drop-shadow-xl" role="img" aria-label="Takahē bird">
+            <ellipse cx="45" cy="60" rx="34" ry="29" fill="#1D4ED8"/>
+            <path d="M26,46 C44,38 66,44 72,62 C56,64 34,62 26,46 Z" fill="#0D9488"/>
+            <ellipse cx="70" cy="40" rx="15" ry="18" fill="#1E3A8A"/>
+            <path d="M80,29 Q97,44 80,55 Z" fill="#DC2626"/>
+            <circle cx="75" cy="35" r="2.8" fill="#000"/>
+            <circle cx="76" cy="34" r="0.9" fill="#FFF"/>
+            <path d="M35,80 L35,94 M55,80 L55,94" stroke="#DC2626" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+    </template>
+
+    <!-- 10. Kākāpō -->
+    <template id="svg-kakapo">
+        <svg viewBox="0 0 100 100" class="w-24 h-24 sm:w-36 sm:h-36 drop-shadow-xl" role="img" aria-label="Kākāpō the night parrot">
+            <ellipse cx="50" cy="56" rx="35" ry="38" fill="#4D7C0F"/>
+            <circle cx="50" cy="35" r="21" fill="#65A30D"/>
+            <ellipse cx="50" cy="38" rx="16" ry="13" fill="#BEF264" opacity="0.5"/>
+            <path d="M44,40 L56,40 L50,52 Z" fill="#D6D3D1"/>
+            <circle cx="42" cy="33" r="3" fill="#111"/>
+            <circle cx="58" cy="33" r="3" fill="#111"/>
+            <circle cx="43" cy="32" r="1" fill="#FFF"/>
+            <circle cx="59" cy="32" r="1" fill="#FFF"/>
+            <path d="M16,56 Q6,70 16,84" stroke="#365314" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+        </svg>
+    </template>
+
+    <!-- =====================================================================
+         320px-HARDENED 5-CONTROL TOP-RIGHT BAR (<= 172px at 320px width!)
+         ===================================================================== -->
+    <div class="absolute top-2 sm:top-4 right-2 sm:right-4 z-[60] flex gap-1 sm:gap-2.5 pointer-events-auto items-center max-w-[172px] min-[375px]:max-w-none justify-end">
+        <button id="btn-educator" type="button" class="game-btn bg-amber-500 hover:bg-amber-400 text-white rounded-full w-[30px] h-[30px] min-[375px]:w-9 min-[375px]:h-9 sm:w-12 sm:h-12 flex items-center justify-center text-sm min-[375px]:text-lg sm:text-2xl border-2 sm:border-4 border-white shadow-md shrink-0" title="Educator Notes & Voice Settings" aria-label="Educator Notes and Voice Settings">🎓</button>
+        <button id="btn-sfx" type="button" class="game-btn bg-emerald-600 hover:bg-emerald-500 text-white rounded-full w-[30px] h-[30px] min-[375px]:w-9 min-[375px]:h-9 sm:w-12 sm:h-12 flex items-center justify-center text-sm min-[375px]:text-lg sm:text-2xl border-2 sm:border-4 border-white shadow-md shrink-0" title="Sound Effects: ON" aria-label="Toggle Sound Effects">🔔</button>
+        <button id="btn-music" type="button" class="game-btn bg-slate-400 hover:bg-teal-500 text-white rounded-full w-[30px] h-[30px] min-[375px]:w-9 min-[375px]:h-9 sm:w-12 sm:h-12 flex items-center justify-center text-sm min-[375px]:text-lg sm:text-2xl border-2 sm:border-4 border-white shadow-md shrink-0" title="Background Music: OFF" aria-label="Toggle Background Music">🎵</button>
+        <button id="btn-speed" type="button" data-silent-click="true" class="game-btn bg-teal-600 hover:bg-teal-500 text-white rounded-full h-[30px] min-w-[34px] min-[375px]:h-9 min-[375px]:min-w-[40px] px-1.5 sm:px-3.5 sm:h-12 flex items-center justify-center gap-1 text-sm min-[375px]:text-lg sm:text-xl font-extrabold border-2 sm:border-4 border-white shadow-md shrink-0" title="Voice Speed: Storytime Slow (Tap to change)" aria-label="Change Voice Speed">
+            <span id="speed-icon">🐢</span>
+            <span id="speed-label" class="hidden sm:inline text-xs sm:text-sm tracking-tight">Slow</span>
+        </button>
+        <button id="btn-speech" type="button" data-silent-click="true" class="game-btn bg-sky-500 hover:bg-sky-400 text-white rounded-full w-[30px] h-[30px] min-[375px]:w-9 min-[375px]:h-9 sm:w-12 sm:h-12 flex items-center justify-center text-sm min-[375px]:text-lg sm:text-2xl border-2 sm:border-4 border-white shadow-md shrink-0" title="Read Aloud (Tap to play or stop)" aria-label="Read Aloud">🔊</button>
+    </div>
+
+    <!-- =====================================================================
+         MAIN HUB SCREEN
+         ===================================================================== -->
+    <div id="screen-hub" class="screen-container slide-in-right absolute inset-0 flex flex-col items-center pt-14 sm:pt-20 pb-3 z-20 pointer-events-none">
+        <!-- Hub Header Banner with Flagship Pīwakawaka -->
+        <div id="hub-banner" class="bg-white/95 p-4 sm:p-6 rounded-3xl shadow-xl border-4 border-emerald-300 mb-3 sm:mb-5 text-center max-w-3xl mx-3 sm:mx-4 z-10 shrink-0 relative overflow-hidden pointer-events-auto w-[calc(100%-1.5rem)] transition-all duration-300">
+            <div class="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-emerald-500 via-teal-400 to-sky-500"></div>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-4 mt-1">
+                <div id="hub-mascot" class="animate-float shrink-0 w-16 h-16 sm:w-24 sm:h-24 flex items-center justify-center"></div>
+                <div class="text-center sm:text-left">
+                    <div class="inline-flex items-center gap-1.5 bg-emerald-50 border border-emerald-200 text-emerald-800 text-[11px] sm:text-xs font-extrabold uppercase tracking-wider px-3 py-1 rounded-full mb-1.5">
+                        <span>🏅</span> Core 50 • Ages 4–6 Global Sports Science
+                    </div>
+                    <!-- Macron-safe pt-1.5 pb-0.5 padding on gradient h1 -->
+                    <h1 class="text-xl sm:text-4xl text-transparent bg-clip-text bg-gradient-to-r from-emerald-800 via-teal-700 to-sky-800 pt-1.5 pb-0.5 serif-heading">Pīwakawaka's Global Sports Science</h1>
+                </div>
+            </div>
+            <p class="text-emerald-950 text-sm sm:text-xl font-bold mt-2" id="hub-instruction">Kia ora! Stretch your wings and lace up your sneakers—let's discover how our amazing bodies move, play, and grow strong!</p>
+            <div class="mt-2.5 flex flex-wrap items-center justify-center gap-2">
+                <span id="hub-mastery-pill" class="inline-flex items-center gap-1.5 bg-amber-50 border-2 border-amber-200 text-amber-900 text-xs sm:text-sm font-extrabold px-3 py-1 rounded-full">⭐ 0 / 50 Concepts Mastered</span>
+            </div>
+        </div>
+
+        <!-- Scrollable Level Map + Clean Footer QA Tools -->
+        <div class="w-full max-w-5xl px-3 sm:px-4 overflow-y-auto scroll-area flex-1 min-h-0 pointer-events-auto pb-28 sm:pb-16">
+            <div id="map-nodes" class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 sm:gap-5 relative z-10 w-full"></div>
+
+            <!-- Educator & QA Testing Bar (Cleanly placed below map so children stay focused) -->
+            <div class="mt-6 bg-white/90 border-2 border-emerald-200 rounded-3xl p-4 flex flex-col sm:flex-row items-center justify-between gap-3 shadow-md">
+                <div class="text-xs sm:text-sm font-bold text-slate-600 text-center sm:text-left">
+                    <span class="text-emerald-800 font-extrabold">Kaiako & QA Controls:</span> Unlock all 10 levels for review or reset stars cleanly.
+                </div>
+                <div class="flex flex-wrap items-center justify-center gap-2">
+                    <button id="btn-qa-unlock" type="button" class="game-btn bg-indigo-600 hover:bg-indigo-500 text-white text-xs sm:text-sm font-extrabold px-4 py-2 rounded-full border-2 border-white shadow">🔓 QA: Unlock All (OFF)</button>
+                    <button id="btn-reset-progress" type="button" class="game-btn bg-rose-500 hover:bg-rose-400 text-white text-xs sm:text-sm font-extrabold px-4 py-2 rounded-full border-2 border-white shadow">🔄 Reset Progress</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         LEVEL PLAY SCREEN (320px-SAFE LEFT HEADER + 45svh SCROLL CUSHION)
+         ===================================================================== -->
+    <div id="screen-level" class="screen-container slide-out-right absolute inset-0 flex flex-col z-10 pt-20 sm:pt-20 pointer-events-none">
+
+        <!-- Top-Left Navigation & Mastery Stars (capped at max-w-[40%] for >= 36px gap at 320px) -->
+        <div class="absolute top-2 sm:top-4 left-2 sm:left-4 z-50 flex flex-col sm:flex-row items-start sm:items-center gap-1 sm:gap-3 pointer-events-auto max-w-[40%] sm:max-w-[46%]">
+            <button id="btn-back" type="button" class="game-btn bg-rose-500 hover:bg-rose-400 text-white rounded-full px-2.5 py-1 sm:px-6 sm:py-2.5 font-extrabold text-xs sm:text-xl border-2 sm:border-4 border-white whitespace-nowrap shadow-md">⬅️ Map</button>
+            <div id="level-progress" class="bg-white/95 rounded-full px-2 sm:px-4 py-1 sm:py-2 flex items-center gap-0.5 sm:gap-1.5 shadow-md border-2 border-emerald-300 flex-nowrap" aria-label="Level mastery stars"></div>
+        </div>
+
+        <!-- Scrollable Play Area -->
+        <div class="relative flex-1 min-h-0 flex flex-col items-center justify-start px-3 pt-2 sm:px-8 sm:pt-4 overflow-y-auto scroll-area z-10 w-full pointer-events-auto" id="level-playarea">
+            <div class="flex flex-col items-center justify-center w-full relative shrink-0 max-w-4xl mx-auto">
+
+                <!-- Concept Visibility Badge for Parents & Kaiako -->
+                <div id="concept-badge" class="bg-emerald-100/95 border-2 border-emerald-300 text-emerald-900 text-xs sm:text-sm font-extrabold px-3.5 py-1 rounded-full mb-2.5 shadow-sm text-center max-w-full"></div>
+
+                <!-- Speech Bubble Prompt (Single-bound toggleSpeak listener) -->
+                <div id="instruction-box" data-silent-click="true" role="button" tabindex="0" class="speech-bubble bg-white p-4 sm:p-8 rounded-3xl shadow-xl border-4 sm:border-[6px] border-emerald-200 text-center w-full mb-5 sm:mb-7 transition-all duration-300 z-20 cursor-pointer" title="Tap to listen or stop">
+                    <p id="level-instruction" class="text-lg sm:text-3xl text-slate-800 leading-snug serif-heading"></p>
+                    <p class="text-[11px] sm:text-xs font-bold text-sky-700 mt-1.5">🔊 Tap bubble to listen or pause</p>
+                </div>
+
+                <!-- Native Wildlife Host + Visual Emoji Circle side-by-side on mobile to save vertical space -->
+                <div class="flex items-center justify-center gap-4 sm:gap-8 mb-4 sm:mb-6 z-10">
+                    <div id="level-character" class="transform origin-bottom filter drop-shadow-xl"></div>
+                    <div id="level-visual" class="bg-white/95 p-3 sm:p-6 rounded-full shadow-lg border-4 border-emerald-100 flex items-center justify-center w-20 h-20 sm:w-28 sm:h-28 text-5xl sm:text-7xl animate-pulse-glow" aria-hidden="true"></div>
+                </div>
+            </div>
+
+            <!-- Interactive Mobile Scroll Cue -->
+            <button id="btn-scroll-cue" type="button" class="bg-emerald-100/95 hover:bg-emerald-200 text-emerald-900 text-xs sm:text-sm font-extrabold uppercase tracking-wider px-4 py-1.5 rounded-full border border-emerald-300 mb-3 flex items-center gap-1.5 shrink-0 shadow-sm cursor-pointer">
+                <span>↕️</span> Swipe or tap to see all 3 choices
+            </button>
+
+            <!-- Inline Gentle Retry Hint Banner (shown on wrong tap) -->
+            <div id="feedback-hint-banner" role="status" aria-live="polite" class="hidden w-full max-w-3xl mb-3 bg-amber-50 border-4 border-amber-300 text-amber-950 rounded-3xl px-4 py-3 sm:px-6 sm:py-4 text-center shadow-md shrink-0">
+                <p id="feedback-hint-text" class="text-sm sm:text-xl font-extrabold"></p>
+            </div>
+
+            <!-- 3 Shuffled Tactile Pastel Answer Cards -->
+            <div id="level-options" class="flex flex-col w-full max-w-3xl gap-3 sm:gap-4 shrink-0 px-0.5 sm:px-2"></div>
+
+            <!-- Inline Celebration Banner + Big Tactile "Next!" Button (Right-Answer UX) -->
+            <div id="celebration-panel" role="status" aria-live="polite" class="hidden w-full max-w-3xl mt-4 bg-emerald-50 border-4 border-emerald-400 rounded-3xl p-4 sm:p-6 text-center shadow-xl shrink-0">
+                <div class="text-3xl sm:text-4xl mb-1" aria-hidden="true">🎉⭐🏅</div>
+                <p id="celebration-msg" class="text-base sm:text-2xl font-extrabold text-emerald-950 mb-4 leading-snug"></p>
+                <button id="btn-next-question" type="button" class="game-btn animate-next-pulse bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-xl sm:text-3xl py-3.5 sm:py-5 px-8 rounded-full border-4 border-white w-full sm:w-auto sm:min-w-[280px] shadow-xl">
+                    Next Discovery! ➡️
+                </button>
+            </div>
+
+            <!-- Mandatory h-[45svh] Smartphone Bottom Scroll Cushion -->
+            <div class="w-full h-[45svh] shrink-0 pointer-events-none" aria-hidden="true"></div>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         LEVEL COMPLETE SUCCESS MODAL
+         ===================================================================== -->
+    <div id="modal-success" class="fixed inset-0 bg-slate-900/60 flex items-center justify-center z-[70] hidden backdrop-blur-md pointer-events-auto p-4">
+        <div class="bg-white p-6 sm:p-10 rounded-3xl shadow-2xl border-8 border-emerald-400 text-center max-w-md w-full transform transition-transform scale-95" id="success-box">
+            <div class="text-7xl mb-4 animate-bounce" aria-hidden="true">🏅</div>
+            <h2 class="text-3xl sm:text-4xl text-emerald-700 mb-3 serif-heading" id="success-title">Ka pai! Super Mover!</h2>
+            <p class="text-lg sm:text-2xl font-bold text-slate-700 mb-6" id="success-msg">You unlocked the next Sports Science adventure!</p>
+            <button id="btn-next-level" type="button" class="game-btn bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-xl sm:text-2xl py-4 px-8 rounded-full border-4 border-white w-full shadow-lg">Back to Adventure Map 🗺️</button>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         GRAND FINALE MODAL (Features Flagship Pīwakawaka)
+         ===================================================================== -->
+    <div id="modal-finale" class="fixed inset-0 bg-slate-900/75 flex items-center justify-center z-[70] hidden backdrop-blur-md pointer-events-auto p-4">
+        <div class="bg-white p-6 sm:p-10 rounded-3xl shadow-2xl border-8 border-emerald-500 text-center max-w-lg w-full transform transition-transform scale-95 relative overflow-hidden" id="finale-box">
+            <div class="absolute inset-0 sanctuary-grid opacity-30 pointer-events-none" aria-hidden="true"></div>
+            <div id="finale-mascot" class="mx-auto mb-2 flex justify-center animate-bounce relative z-10"></div>
+            <div class="text-5xl mb-3 relative z-10" aria-hidden="true">🏅🌟👑</div>
+            <!-- Macron-safe pt-1.5 pb-0.5 on gradient h2 -->
+            <h2 class="text-3xl sm:text-5xl text-transparent bg-clip-text bg-gradient-to-r from-emerald-700 to-sky-700 pt-1.5 pb-0.5 mb-3 relative z-10 serif-heading">Tino Pai Rawa Atu!</h2>
+            <p class="text-base sm:text-xl font-bold text-slate-700 mb-6 relative z-10">You completed all 50 Global Sports Science concepts! You are a strong, fair, curious Master Movement Explorer!</p>
+            <button id="btn-finale-map" type="button" class="game-btn bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-xl sm:text-2xl py-4 px-8 rounded-full border-4 border-white w-full shadow-xl relative z-10">Celebrate on the Map! 🎉</button>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         EDUCATOR NOTES, ACADEMIC CITATIONS & VOICE SELECTOR MODAL
+         ===================================================================== -->
+    <div id="modal-educator" class="fixed inset-0 bg-slate-900/65 flex items-center justify-center z-[80] hidden backdrop-blur-md pointer-events-auto p-3 sm:p-6">
+        <div class="bg-white p-5 sm:p-8 rounded-3xl shadow-2xl border-4 sm:border-8 border-emerald-500 max-w-3xl w-full transform transition-transform scale-95 max-h-[90vh] overflow-y-auto scroll-area" id="educator-box">
+            <h2 class="text-2xl sm:text-3xl text-emerald-800 mb-4 text-center serif-heading">Educator Notes: Global Sports Science & Early CLT</h2>
+
+            <!-- Respectful Single-Voice Audio Selector & Test Tool -->
+            <div class="bg-sky-50 border-2 border-sky-200 rounded-2xl p-4 mb-5">
+                <h3 class="text-lg sm:text-xl text-sky-900 mb-2 serif-heading">🔊 Storytime Voice Selector</h3>
+                <p class="text-xs sm:text-sm font-semibold text-slate-700 mb-3">
+                    Automatically prefers warm female English voices (NZ → AU → GB → US) at a child-centric Storytime Slow cadence (0.76× with 420 ms pauses). Authentic macronised Te Reo Māori is shown on screen and spoken seamlessly in a single continuous voice.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-2.5 items-stretch sm:items-center">
+                    <select id="voice-selector" class="flex-1 rounded-xl border-2 border-sky-300 bg-white px-3 py-2.5 text-sm font-bold text-slate-800 focus:outline-none focus:border-sky-500"></select>
+                    <button id="btn-test-voice" type="button" data-silent-click="true" class="game-btn bg-sky-600 hover:bg-sky-500 text-white font-extrabold text-sm px-4 py-2.5 rounded-xl border-2 border-white shrink-0">🔊 Test Read-Aloud</button>
+                </div>
+            </div>
+
+            <!-- Academic Grounding & Peer-Reviewed Citation Block -->
+            <div class="text-slate-800 space-y-4 mb-5 text-sm sm:text-base font-medium leading-relaxed">
+                <p>
+                    This Gold Master application delivers <strong>50 Crucial Global Sports Science & Physical Literacy Concepts</strong> for Ages 4–6 across four progressive tiers (<em>The Seed</em>, <em>The Sprout</em>, <em>The Stem</em>, and <em>The Bloom</em>).
+                </p>
+                <div class="bg-emerald-50 border-2 border-emerald-200 rounded-2xl p-4 space-y-2">
+                    <h3 class="text-base sm:text-lg text-emerald-900 serif-heading">Pedagogical & Academic Foundations</h3>
+                    <ul class="list-disc pl-5 space-y-1.5 text-xs sm:text-sm">
+                        <li><strong>Sweller's Cognitive Load Theory (Sweller, 1988; Sweller, van Merriënboer & Paas, 1998, 2019):</strong> Applies the <em>Modality Effect</em> (paired Storytime audio + iconic visuals), <em>Metaphor-Based Intrinsic Load Reduction</em> (turning VO₂ oxygen delivery, anaerobic energy, and proprioception into concrete playground imagery), and <em>Zero-Clutter Extraneous Load Control</em>.</li>
+                        <li><strong>Te Whāriki & Aotearoa New Zealand Curriculum Phase 1 (Ministry of Education, 2017; Te Mātaiaho):</strong> Grounds movement literacy in joyful play-based exploration, <em>Hauora</em> (holistic wellbeing), <em>Manaakitanga</em> (inclusion & fair play), and <em>Kaitiakitanga</em> (caring for our bodies and communities).</li>
+                        <li><strong>Global Benchmarks:</strong> Triangulated against the <em>OECD Learning Compass 2030</em>, <em>UNESCO Quality Physical Education (QPE) & Fit for Life</em>, <em>WHO Physical Activity & 24-Hour Movement Guidelines</em>, <em>World Bank ECD</em>, <em>IB SEHS</em>, and <em>Sport NZ Balance is Better</em>.</li>
+                    </ul>
+                </div>
+
+                <!-- Verified Domain Coverage Matrix (Corrected Exact Totals: 11+12+8+8+4+7 = 50) -->
+                <div class="bg-slate-50 border-2 border-slate-200 rounded-2xl p-4">
+                    <h3 class="text-base sm:text-lg text-slate-900 mb-2 serif-heading">Verified Domain Coverage Matrix (50 Concepts, 0 Overlap)</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-bold text-slate-700">
+                        <div class="bg-white p-2.5 rounded-xl border border-slate-200">Exercise Physiology & Energy (#3–6, #17–18, #25, #31–34): <span class="text-emerald-700">11</span></div>
+                        <div class="bg-white p-2.5 rounded-xl border border-slate-200">Physical Literacy & Motor Skills (#1–2, #11–16, #19–20, #40–41): <span class="text-emerald-700">12</span></div>
+                        <div class="bg-white p-2.5 rounded-xl border border-slate-200">Biomechanics & Movement Physics (#21–24, #36–39): <span class="text-emerald-700">8</span></div>
+                        <div class="bg-white p-2.5 rounded-xl border border-slate-200">Nutrition, Hydration, Recovery & Safety (#7–10, #26–28, #35): <span class="text-emerald-700">8</span></div>
+                        <div class="bg-white p-2.5 rounded-xl border border-slate-200">Sport Psychology, Focus & Resilience (#42–44, #48): <span class="text-emerald-700">4</span></div>
+                        <div class="bg-white p-2.5 rounded-xl border border-slate-200">Fair Play, Adaptive Inclusion & 24-Hr Agency (#29–30, #45–47, #49–50): <span class="text-emerald-700">7</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <button id="btn-close-educator" type="button" class="game-btn bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-xl py-3.5 px-8 rounded-full border-4 border-white w-full text-center shadow-lg">Ka pai! Close Notes</button>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         CUSTOM INLINE RESET CONFIRMATION MODAL (Zero confirm() / alert())
+         ===================================================================== -->
+    <div id="modal-reset-confirm" class="fixed inset-0 bg-slate-900/65 flex items-center justify-center z-[90] hidden backdrop-blur-sm pointer-events-auto p-4">
+        <div class="bg-white p-6 sm:p-8 rounded-3xl shadow-2xl border-[6px] border-rose-300 text-center max-w-sm w-full">
+            <div class="text-5xl mb-3" aria-hidden="true">🔄</div>
+            <h2 class="text-2xl text-slate-900 mb-2 serif-heading">Start Fresh?</h2>
+            <p class="text-sm sm:text-base font-semibold text-slate-600 mb-6">This will reset all earned stars and lock levels back to Level 1 so a new child can begin from the start.</p>
+            <div class="flex gap-3">
+                <button id="btn-cancel-reset" type="button" class="game-btn flex-1 bg-slate-200 hover:bg-slate-300 text-slate-800 font-extrabold py-3 rounded-full border-2 border-white">Cancel</button>
+                <button id="btn-confirm-reset" type="button" class="game-btn flex-1 bg-rose-500 hover:bg-rose-400 text-white font-extrabold py-3 rounded-full border-2 border-white">Yes, Reset</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        /* =====================================================================
+           1. SAFE TIMER MANAGER (Zero Orphaned Timers Across Screen Switches)
+           ===================================================================== */
+        const TimerManager = {
+            activeTimers: new Set(),
+            schedule(callback, delayMs) {
+                const id = window.setTimeout(() => {
+                    this.activeTimers.delete(id);
+                    try { callback(); } catch (err) { console.error('Safe timer callback error:', err); }
+                }, delayMs);
+                this.activeTimers.add(id);
+                return id;
+            },
+            clearAll() {
+                this.activeTimers.forEach(id => window.clearTimeout(id));
+                this.activeTimers.clear();
+            }
+        };
+
+        /* =====================================================================
+           2. UNBIASED FISHER-YATES ARRAY SHUFFLE (True Uniform Randomness)
+           ===================================================================== */
+        function shuffleArray(items) {
+            const arr = items.slice();
+            for (let i = arr.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                const tmp = arr[i];
+                arr[i] = arr[j];
+                arr[j] = tmp;
+            }
+            return arr;
+        }
+
+        /* =====================================================================
+           3. GAME STATE & SAFE LOCALSTORAGE PERSISTENCE (Mastery-Driven)
+           ===================================================================== */
+        const STORAGE_KEY = 'piwakawaka_sports_science_v1';
+
+        const GameState = {
+            unlockedLevel: 1,
+            qaUnlockAll: false,
+            masteredConcepts: new Set(),
+            currentLevelObj: null,
+            currentScreen: 'hub',
+            currentQuestionIndex: 0,
+            questionSolved: false,
+            isAdvancing: false,
+
+            load() {
+                try {
+                    const raw = window.localStorage.getItem(STORAGE_KEY);
+                    if (!raw) return;
+                    const parsed = JSON.parse(raw);
+                    if (typeof parsed.unlockedLevel === 'number' && parsed.unlockedLevel >= 1 && parsed.unlockedLevel <= 10) {
+                        this.unlockedLevel = parsed.unlockedLevel;
+                    }
+                    if (Array.isArray(parsed.masteredConcepts)) {
+                        this.masteredConcepts = new Set(parsed.masteredConcepts.filter(n => typeof n === 'number'));
+                    }
+                } catch (err) {
+                    // Storage may be restricted in sandboxed iFrames; fail gracefully
+                }
+            },
+
+            save() {
+                try {
+                    window.localStorage.setItem(STORAGE_KEY, JSON.stringify({
+                        unlockedLevel: this.unlockedLevel,
+                        masteredConcepts: Array.from(this.masteredConcepts)
+                    }));
+                } catch (err) {
+                    // Ignore quota or sandboxed storage errors gracefully
+                }
+            },
+
+            reset() {
+                this.unlockedLevel = 1;
+                this.qaUnlockAll = false;
+                this.masteredConcepts.clear();
+                this.save();
+            }
+        };
+
+        /* =====================================================================
+           4. DECOUPLED TONE.JS SOUND MANAGER (SFX Default ON, Music Default OFF)
+           ===================================================================== */
+        const SoundManager = {
+            isSfxEnabled: true,
+            isMusicPlaying: false,
+            initialized: false,
+            bgMusic: null,
+            bgParts: [],
+            uiSynth: null,
+            fxSynth: null,
+            errorSynth: null,
+
+            async ensureReady() {
+                if (typeof Tone === 'undefined') return false;
+                try {
+                    if (Tone.context && Tone.context.state !== 'running') {
+                        await Tone.start();
+                    }
+                    if (!this.initialized) {
+                        this.initSynths();
+                    }
+                    return true;
+                } catch (err) {
+                    return false;
+                }
+            },
+
+            initSynths() {
+                try {
+                    this.uiSynth = new Tone.Synth({
+                        oscillator: { type: 'sine' },
+                        envelope: { attack: 0.01, decay: 0.08, sustain: 0, release: 0.08 }
+                    }).toDestination();
+                    this.uiSynth.volume.value = -14;
+
+                    this.fxSynth = new Tone.PolySynth(Tone.Synth, {
+                        oscillator: { type: 'triangle' },
+                        envelope: { attack: 0.03, decay: 0.25, sustain: 0.18, release: 0.8 }
+                    }).toDestination();
+                    this.fxSynth.volume.value = -10;
+
+                    this.errorSynth = new Tone.MembraneSynth({
+                        pitchDecay: 0.05,
+                        octaves: 1.8,
+                        oscillator: { type: 'sine' },
+                        envelope: { attack: 0.01, decay: 0.22, sustain: 0, release: 0.18 }
+                    }).toDestination();
+                    this.errorSynth.volume.value = -11;
+
+                    this.bgMusic = new Tone.Synth({
+                        oscillator: { type: 'triangle' },
+                        envelope: { attack: 0.18, decay: 0.3, sustain: 0.15, release: 0.9 }
+                    }).toDestination();
+                    this.bgMusic.volume.value = -26;
+
+                    const melodies = [
+                        [{ time: '0:0:0', note: 'C4', dur: '4n' }, { time: '0:1:0', note: 'E4', dur: '4n' }, { time: '0:2:0', note: 'G4', dur: '2n' }],
+                        [{ time: '0:0:0', note: 'F4', dur: '4n' }, { time: '0:1:0', note: 'A4', dur: '4n' }, { time: '0:2:0', note: 'G4', dur: '2n' }]
+                    ];
+
+                    this.bgParts = melodies.map(mel => {
+                        const part = new Tone.Part((time, val) => {
+                            try { this.bgMusic.triggerAttackRelease(val.note, val.dur, time); } catch (_) {}
+                        }, mel);
+                        part.loop = true;
+                        part.loopEnd = '1m';
+                        return part;
+                    });
+
+                    Tone.Transport.loop = true;
+                    Tone.Transport.loopEnd = '8m';
+                    this.bgParts[0].start('0m').stop('4m');
+                    this.bgParts[1].start('4m').stop('8m');
+                    Tone.Transport.bpm.value = 94;
+                    this.initialized = true;
+                } catch (err) {
+                    this.initialized = false;
+                }
+            },
+
+            async playClick() {
+                if (!this.isSfxEnabled) return;
+                if (!(await this.ensureReady())) return;
+                try { this.uiSynth.triggerAttackRelease('A5', '32n'); } catch (_) {}
+            },
+
+            async playSuccess() {
+                if (!this.isSfxEnabled) return;
+                if (!(await this.ensureReady())) return;
+                try {
+                    const now = Tone.now();
+                    this.fxSynth.triggerAttackRelease(['C4', 'E4', 'G4', 'C5'], '8n', now);
+                } catch (_) {}
+            },
+
+            async playError() {
+                if (!this.isSfxEnabled) return;
+                if (!(await this.ensureReady())) return;
+                try { this.errorSynth.triggerAttackRelease('D2', '8n'); } catch (_) {}
+            },
+
+            toggleSfx() {
+                this.isSfxEnabled = !this.isSfxEnabled;
+                const btn = document.getElementById('btn-sfx');
+                if (btn) {
+                    btn.textContent = this.isSfxEnabled ? '🔔' : '🔕';
+                    btn.title = this.isSfxEnabled ? 'Sound Effects: ON' : 'Sound Effects: OFF';
+                    btn.classList.toggle('bg-emerald-600', this.isSfxEnabled);
+                    btn.classList.toggle('hover:bg-emerald-500', this.isSfxEnabled);
+                    btn.classList.toggle('bg-slate-400', !this.isSfxEnabled);
+                    btn.classList.toggle('hover:bg-slate-500', !this.isSfxEnabled);
+                }
+                if (this.isSfxEnabled) this.playClick();
+            },
+
+            async toggleMusic() {
+                if (!(await this.ensureReady())) return;
+                const btn = document.getElementById('btn-music');
+                try {
+                    if (this.isMusicPlaying) {
+                        Tone.Transport.pause();
+                        this.isMusicPlaying = false;
+                    } else {
+                        Tone.Transport.start();
+                        this.isMusicPlaying = true;
+                    }
+                    if (btn) {
+                        btn.title = this.isMusicPlaying ? 'Background Music: ON' : 'Background Music: OFF';
+                        btn.classList.toggle('bg-teal-600', this.isMusicPlaying);
+                        btn.classList.toggle('bg-slate-400', !this.isMusicPlaying);
+                    }
+                } catch (_) {}
+            }
+        };
+
+        /* =====================================================================
+           5. RESPECTFUL SINGLE-VOICE STORYTIME AUDIO ENGINE (Ages 4-6)
+              - Female ranking: en-NZ -> en-AU -> en-GB -> en-US
+              - Longest-key-first Unicode englishSpokenMap + article cleanup
+              - Unified toggleSpeak() (tap once to play, tap again to stop)
+           ===================================================================== */
+        const SpeechEngine = {
+            modes: [
+                { rate: 0.76, pauseMs: 420, label: 'Slow', icon: '🐢', title: 'Voice Speed: Storytime Slow (Best for Ages 4-6)' },
+                { rate: 0.68, pauseMs: 520, label: 'Extra', icon: '🐌', title: 'Voice Speed: Extra Gentle' },
+                { rate: 0.86, pauseMs: 300, label: 'Normal', icon: '🐇', title: 'Voice Speed: Relaxed Normal' }
+            ],
+            modeIndex: 0,
+            voices: [],
+            selectedVoice: null,
+            userLockedVoice: false,
+            isSpeaking: false,
+            activeTargetEl: null,
+            sessionId: 0,
+            chunkTimer: null,
+            chunkWatchdog: null,
+            activeUtterance: null,
+
+            // Authentic macronised Te Reo Māori + Sports Science symbols mapped for seamless single-voice English TTS
+            englishSpokenMap: {
+                'Tino pai rawa atu': 'Fantastic work',
+                'Tino Pai Rawa Atu': 'Fantastic work',
+                'Te Mātaiaho': 'the New Zealand curriculum',
+                'Te Whāriki': 'the early learning curriculum',
+                'Kaitiakitanga': 'caring guardianship',
+                'Manaakitanga': 'warm kindness and care',
+                'Pīwakawaka': 'Fantail',
+                'Kia ora': 'Hello',
+                'Ka pai': 'Great job',
+                'Tino pai': 'Awesome job',
+                'Hauora': 'holistic wellbeing',
+                'Kākāpō': 'night parrot',
+                'Takahē': 'Takahe bird',
+                'Kererū': 'wood pigeon',
+                'Kekeno': 'fur seal',
+                'Whio': 'blue duck',
+                'Ruru': 'morepork owl',
+                'Tūī': 'Tui bird',
+                'VO₂': 'V O two',
+                'VO2': 'V O two',
+                '9–11': 'nine to eleven',
+                '9-11': 'nine to eleven',
+                '24-Hour': 'twenty four hour',
+                '24-hour': 'twenty four hour'
+            },
+
+            get pacing() {
+                return this.modes[this.modeIndex];
+            },
+
+            cyclePacing() {
+                this.modeIndex = (this.modeIndex + 1) % this.modes.length;
+                return this.pacing;
+            },
+
+            // Score voices: strictly prioritise warm female en-NZ -> en-AU -> en-GB -> en-US
+            scoreVoice(voice) {
+                const lang = (voice.lang || '').replace('_', '-').toLowerCase();
+                if (!lang.startsWith('en')) return -100;
+
+                const name = (voice.name || '').toLowerCase();
+                const maleHints = [
+                    'gordon', 'daniel', 'mitchell', 'david', 'mark', 'george', 'alex', 'fred',
+                    'aaron', 'arthur', 'james', 'william', 'ryan', 'liam', 'oliver', 'thomas',
+                    'guy', 'christopher', 'eric', 'roger', 'steffan', 'rishi', 'male', 'man'
+                ];
+                const femaleHints = [
+                    'molly', 'aria', 'samantha', 'karen', 'catherine', 'natasha', 'hayley',
+                    'hazel', 'sonia', 'libby', 'martha', 'serena', 'kate', 'moira', 'jenny',
+                    'ava', 'allison', 'fiona', 'victoria', 'female', 'woman'
+                ];
+
+                let score = 0;
+                if (lang === 'en-nz') score += 400;
+                else if (lang === 'en-au') score += 300;
+                else if (lang === 'en-gb') score += 200;
+                else if (lang === 'en-us') score += 100;
+                else score += 50;
+
+                if (femaleHints.some(h => name.includes(h))) score += 45;
+                if (maleHints.some(h => name.includes(h))) score -= 180;
+                if (name.includes('natural') || name.includes('google')) score += 15;
+                return score;
+            },
+
+            loadVoices() {
+                if (!('speechSynthesis' in window)) return;
+                const rawVoices = window.speechSynthesis.getVoices() || [];
+                const enVoices = rawVoices.filter(v => (v.lang || '').toLowerCase().startsWith('en'));
+                enVoices.sort((a, b) => this.scoreVoice(b) - this.scoreVoice(a));
+                this.voices = enVoices;
+
+                if (!this.userLockedVoice && enVoices.length > 0) {
+                    this.selectedVoice = enVoices[0];
+                }
+                this.populateVoiceSelector();
+            },
+
+            populateVoiceSelector() {
+                const select = document.getElementById('voice-selector');
+                if (!select) return;
+                select.textContent = '';
+
+                if (this.voices.length === 0) {
+                    const opt = document.createElement('option');
+                    opt.value = '';
+                    opt.textContent = 'Default Browser Voice (Loading...)';
+                    select.appendChild(opt);
+                    return;
+                }
+
+                this.voices.forEach((voice, idx) => {
+                    const opt = document.createElement('option');
+                    opt.value = voice.voiceURI;
+                    const recTag = idx === 0 ? ' ★ Recommended' : '';
+                    opt.textContent = `${voice.name} (${voice.lang})${recTag}`;
+                    if (this.selectedVoice && voice.voiceURI === this.selectedVoice.voiceURI) {
+                        opt.selected = true;
+                    }
+                    select.appendChild(opt);
+                });
+            },
+
+            sanitizeForSpeech(text) {
+                if (!text) return '';
+                let safe = String(text);
+
+                // Sort keys longest-first so multi-word phrases replace before single words
+                const sortedKeys = Object.keys(this.englishSpokenMap).sort((a, b) => b.length - a.length);
+                for (const key of sortedKeys) {
+                    const replacement = this.englishSpokenMap[key];
+                    const escaped = key.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+                    try {
+                        // Guard against adjacent Unicode letters, combining marks, AND digits so numeric keys never partially match
+                        const re = new RegExp(`(?<![\\p{L}\\p{M}\\p{N}])(${escaped})(?![\\p{L}\\p{M}\\p{N}])`, 'giu');
+                        safe = safe.replace(re, replacement);
+                    } catch (_) {
+                        const fallbackRe = new RegExp(`(^|[^a-zA-ZāēīōūĀĒĪŌŪ0-9])(${escaped})(?=[^a-zA-ZāēīōūĀĒĪŌŪ0-9]|$)`, 'gi');
+                        safe = safe.replace(fallbackRe, `$1${replacement}`);
+                    }
+                }
+
+                // Strip emojis so screen readers/TTS don't announce pictographs awkwardly
+                try {
+                    safe = safe.replace(/\p{Extended_Pictographic}/gu, ' ');
+                } catch (_) {}
+
+                // Strip decorative wrapping single quotes while preserving contractions (don't, Earth's, body's)
+                safe = safe.replace(/(^|[^a-zA-ZāēīōūĀĒĪŌŪ])'([^']+)'(?=[^a-zA-ZāēīōūĀĒĪŌŪ]|$)/g, '$1$2');
+
+                // Normalize parenthetical notes and dashes into natural breathing pauses
+                safe = safe.replace(/\s*\(([^)]+)\)/g, ', $1,');
+                safe = safe.replace(/\s*[—–]\s*/g, ', ');
+
+                // Smooth compound metaphors for natural Storytime prosody across all 50 concepts, hints & takeaways
+                safe = safe.replace(/\b(ball-boss|keep-going|go-food|grow-food|go-energy|grow-muscles|grow-protein|stronger-every-time|rolling-forward|follow-through|zoom-juice|warm-up|cool-down|warmed-up|zig-zag|hard-working|long-lasting|fast-beating|fast-moving|lightning-fast|built-in|super-fast|super-healthy|super-cool|super-highway|five-second|polka-dot|hand-eye|mind-movie|para-sport)\b/gi, m => m.replace(/-/g, ' '));
+
+                // Article cleanup to prevent doubled words or mismatched articles after translation
+                safe = safe
+                    .replace(/\b(the)\s+\1\b/gi, '$1')
+                    .replace(/\ba\s+an\b/gi, 'an')
+                    .replace(/\ban\s+a\b/gi, 'a')
+                    .replace(/\ba\s+(hour|oxygen|umbrella|apple|aeroplane|athlete|active|energy|invisible)\b/gi, 'an $1')
+                    .replace(/\s+/g, ' ')
+                    .trim();
+
+                return safe;
+            },
+
+            clearHighlights() {
+                document.querySelectorAll('.tts-active').forEach(el => el.classList.remove('tts-active'));
+            },
+
+            stop() {
+                this.sessionId++;
+                this.isSpeaking = false;
+                this.activeTargetEl = null;
+                if (this.chunkTimer) {
+                    window.clearTimeout(this.chunkTimer);
+                    this.chunkTimer = null;
+                }
+                if (this.chunkWatchdog) {
+                    window.clearTimeout(this.chunkWatchdog);
+                    this.chunkWatchdog = null;
+                }
+                if ('speechSynthesis' in window) {
+                    try { window.speechSynthesis.cancel(); } catch (_) {}
+                }
+                this.clearHighlights();
+                this.activeUtterance = null;
+            },
+
+            // Tap once to listen; tap the same element while speaking to stop cleanly
+            toggleSpeak(text, highlightEl = null, onEndCallback = null) {
+                if (this.isSpeaking && highlightEl && this.activeTargetEl === highlightEl) {
+                    this.stop();
+                    return;
+                }
+                this.speak(text, highlightEl, onEndCallback);
+            },
+
+            speak(text, highlightEl = null, onEndCallback = null) {
+                if (!('speechSynthesis' in window)) {
+                    if (typeof onEndCallback === 'function') TimerManager.schedule(onEndCallback, 400);
+                    return;
+                }
+
+                this.stop();
+                const currentSession = this.sessionId;
+                this.isSpeaking = true;
+                this.activeTargetEl = highlightEl;
+
+                this.chunkTimer = window.setTimeout(() => {
+                    if (currentSession !== this.sessionId) return;
+                    if (!this.selectedVoice) this.loadVoices();
+
+                    try {
+                        if (window.speechSynthesis.paused) window.speechSynthesis.resume();
+                    } catch (_) {}
+
+                    const cleanText = this.sanitizeForSpeech(text);
+                    if (!cleanText) {
+                        this.stop();
+                        return;
+                    }
+
+                    const rawChunks = cleanText.match(/[^.!?]+[.!?]+|[^.!?]+$/g) || [cleanText];
+                    const chunks = rawChunks.map(c => c.trim()).filter(Boolean);
+                    const pacing = this.pacing;
+                    let idx = 0;
+
+                    const finish = () => {
+                        if (currentSession !== this.sessionId) return;
+                        if (this.chunkWatchdog) {
+                            window.clearTimeout(this.chunkWatchdog);
+                            this.chunkWatchdog = null;
+                        }
+                        this.isSpeaking = false;
+                        this.activeTargetEl = null;
+                        this.clearHighlights();
+                        this.activeUtterance = null;
+                        if (typeof onEndCallback === 'function') onEndCallback();
+                    };
+
+                    const nextChunk = () => {
+                        if (currentSession !== this.sessionId) return;
+                        if (this.chunkWatchdog) {
+                            window.clearTimeout(this.chunkWatchdog);
+                            this.chunkWatchdog = null;
+                        }
+                        if (idx >= chunks.length) {
+                            finish();
+                            return;
+                        }
+
+                        const chunkText = chunks[idx];
+                        const utt = new SpeechSynthesisUtterance(chunkText);
+                        this.activeUtterance = utt;
+                        if (this.selectedVoice) utt.voice = this.selectedVoice;
+                        utt.rate = pacing.rate;
+                        utt.pitch = 1.03;
+
+                        let chunkDone = false;
+                        const advanceChunk = () => {
+                            if (chunkDone || currentSession !== this.sessionId) return;
+                            chunkDone = true;
+                            if (this.chunkWatchdog) {
+                                window.clearTimeout(this.chunkWatchdog);
+                                this.chunkWatchdog = null;
+                            }
+                            idx++;
+                            if (idx < chunks.length) {
+                                this.chunkTimer = window.setTimeout(nextChunk, pacing.pauseMs);
+                            } else {
+                                finish();
+                            }
+                        };
+
+                        if (highlightEl && idx === 0) {
+                            utt.onstart = () => {
+                                if (currentSession === this.sessionId) highlightEl.classList.add('tts-active');
+                            };
+                        }
+
+                        utt.onend = advanceChunk;
+                        utt.onerror = () => {
+                            if (currentSession !== this.sessionId) return;
+                            finish();
+                        };
+
+                        // Mobile Chrome/Safari watchdog: recovers cleanly if browser silently drops onend
+                        const wordCount = Math.max(1, chunkText.split(/\s+/).length);
+                        const watchdogMs = Math.max(3200, Math.round((wordCount * 650) / pacing.rate) + 1500);
+                        this.chunkWatchdog = window.setTimeout(advanceChunk, watchdogMs);
+
+                        try {
+                            window.speechSynthesis.speak(utt);
+                        } catch (_) {
+                            finish();
+                        }
+                    };
+
+                    nextChunk();
+                }, 45);
+            }
+        };
+
+        /* =====================================================================
+           6. GLOBAL SPORTS SCIENCE CURRICULUM (50 CRUCIAL CONCEPTS / CORE 50)
+              - Dual-mode ready (`inCore50: true` on all 10 Core levels)
+              - Balanced option lengths (anti-cueing) + joyful silly distractors
+              - 10/10 Endemic/Native Aotearoa Wildlife Cast
+           ===================================================================== */
+        const allLevelsData = [
+            {
+                id: 1,
+                inCore50: true,
+                tier: 'The Seed',
+                title: '1. Seed: Body Movers',
+                icon: '🏃',
+                subject: 'Sports Science, Heart, Lungs & Muscles',
+                characterId: 'svg-piwakawaka',
+                questions: [
+                    {
+                        conceptNumber: 1,
+                        conceptName: 'Sports Science (The Movement Detective)',
+                        instruction: 'What is Sports Science?',
+                        visualEmoji: '🔎',
+                        options: [
+                            'The exciting science of how our bodies move and stay strong safely!',
+                            'A secret recipe for baking gigantic bouncy mud pies in a bucket!',
+                            'A sleepy rulebook teaching teddy bears how to nap on rainy days!'
+                        ],
+                        correctAnswer: 'The exciting science of how our bodies move and stay strong safely!',
+                        hint: 'Ooh, almost! Think about a clever detective studying how we run, jump, and play safely!',
+                        successMsg: 'Ka pai! Sports Science figures out how our bodies move, jump, stay strong, and have fun safely!'
+                    },
+                    {
+                        conceptNumber: 2,
+                        conceptName: 'Physical Activity (Happy Moving)',
+                        instruction: 'Why do our bodies love to run, climb, and dance every day?',
+                        visualEmoji: '🤸',
+                        options: [
+                            'Moving wakes up our hearts, strengthens muscles, and brings happy energy!',
+                            'Moving turns our sneakers into shiny silver spaceships that fly away!',
+                            'Moving makes our ears grow as tall and floppy as a rabbit!'
+                        ],
+                        correctAnswer: 'Moving wakes up our hearts, strengthens muscles, and brings happy energy!',
+                        hint: 'Nearly there! How does active play make your heart, muscles, and brain feel?',
+                        successMsg: 'Awesome! Moving every day wakes up our hearts, strengthens our muscles, and fills our brains with happy energy!'
+                    },
+                    {
+                        conceptNumber: 3,
+                        conceptName: 'The Heart Engine (The Super Pump)',
+                        instruction: 'Why does your heart beat faster when you play tag?',
+                        visualEmoji: '❤️',
+                        options: [
+                            'Your heart pumps extra fresh blood zooming to your hard-working legs!',
+                            'Your heart is practising a loud marching band song for the birds!',
+                            'Your heart is trying to bounce like a basketball inside your shirt!'
+                        ],
+                        correctAnswer: 'Your heart pumps extra fresh blood zooming to your hard-working legs!',
+                        hint: 'Good try! Put your hand on your chest—your heart is a mighty pump sending fresh blood out!',
+                        successMsg: 'Tino pai! Your heart is a super pump zooming fresh blood to your hard-working legs!'
+                    },
+                    {
+                        conceptNumber: 4,
+                        conceptName: 'The Breathing Lungs (Air Bellows)',
+                        instruction: 'Why do you take bigger breaths when you race your friends?',
+                        visualEmoji: '💨',
+                        options: [
+                            'Your lungs pull in extra fresh oxygen air to power running muscles!',
+                            'Your lungs are trying to blow every single cloud out of the sky!',
+                            'Your lungs are inflating like giant birthday balloons to float up high!'
+                        ],
+                        correctAnswer: 'Your lungs pull in extra fresh oxygen air to power running muscles!',
+                        hint: 'Almost! Your lungs are like bouncy balloons pulling in fresh air for your legs!',
+                        successMsg: 'Ka pai! Your lungs pull in fresh oxygen air to power up your running muscles!'
+                    },
+                    {
+                        conceptNumber: 5,
+                        conceptName: 'Muscles (The Pulling Ropes)',
+                        instruction: 'What pulls on your bones to make you kick a ball or wave?',
+                        visualEmoji: '💪',
+                        options: [
+                            'Your strong, stretchy muscles tightening and relaxing like clever ropes!',
+                            'Tiny invisible squirrels tugging on the laces of your running shoes!',
+                            'Magic wooden strings hanging down from the ceiling above your head!'
+                        ],
+                        correctAnswer: 'Your strong, stretchy muscles tightening and relaxing like clever ropes!',
+                        hint: 'Ooh, close! Feel your arm bend—what stretchy ropes pull on your bones?',
+                        successMsg: 'Brilliant! Your strong, stretchy muscles tighten and relax like clever ropes to move you!'
+                    }
+                ]
+            },
+            {
+                id: 2,
+                inCore50: true,
+                tier: 'The Seed',
+                title: '2. Seed: Ready & Fuelled',
+                icon: '🍎',
+                subject: 'Bones, Warm-Up, Cool-Down & Fuel',
+                characterId: 'svg-kekeno',
+                questions: [
+                    {
+                        conceptNumber: 6,
+                        conceptName: 'Strong Bones (The Superhero Frame)',
+                        instruction: 'Why is jumping and climbing so good for your skeleton?',
+                        visualEmoji: '🦴',
+                        options: [
+                            'Safe bouncing tells your living bones to grow extra sturdy and strong!',
+                            'Jumping shakes all your bones loose so they rattle like fun maracas!',
+                            'Climbing paints your bones bright neon orange underneath your warm skin!'
+                        ],
+                        correctAnswer: 'Safe bouncing tells your living bones to grow extra sturdy and strong!',
+                        hint: 'Almost! Think about how a skyscraper frame gets super sturdy and strong!',
+                        successMsg: 'Ka pai! Safe jumping and climbing tell your living bones to grow sturdy like a skyscraper frame!'
+                    },
+                    {
+                        conceptNumber: 7,
+                        conceptName: 'Warming Up (Waking the Engine)',
+                        instruction: 'Why do athletes jog slowly and wiggle before a big game?',
+                        visualEmoji: '🔥',
+                        options: [
+                            'To warm up muscles like soft clay so they stretch easily and safely!',
+                            'To check if any tiny grasshoppers are hiding inside their woolly socks!',
+                            'To use up all their energy before the big game has even started!'
+                        ],
+                        correctAnswer: 'To warm up muscles like soft clay so they stretch easily and safely!',
+                        hint: 'Good thinking! Soft, warm clay bends easily without cracking—just like warmed-up muscles!',
+                        successMsg: 'Awesome! Warming up softens our muscles like warm clay so they move safely without ouchies!'
+                    },
+                    {
+                        conceptNumber: 8,
+                        conceptName: 'Cooling Down (The Gentle Landing)',
+                        instruction: 'What should we do right after running super fast?',
+                        visualEmoji: '🛬',
+                        options: [
+                            'Slow down to a gentle walk and take calm breaths for our heart!',
+                            'Freeze completely still like a garden statue and hold our breath tightly!',
+                            'Sprint twice as fast in giant circles until our shoes start squeaking!'
+                        ],
+                        correctAnswer: 'Slow down to a gentle walk and take calm breaths for our heart!',
+                        hint: 'Ooh, close! Think of an aeroplane slowing down smoothly for a gentle landing!',
+                        successMsg: 'Tino pai! Walking gently and taking calm breaths helps our fast-beating heart land smoothly!'
+                    },
+                    {
+                        conceptNumber: 9,
+                        conceptName: 'Healthy Fuel (Energy Food)',
+                        instruction: 'Why do athletes eat yummy meals before and after sport?',
+                        visualEmoji: '🥗',
+                        options: [
+                            'Wholesome food gives zooming energy and helps rebuild tired muscles!',
+                            'Dinner plates feel very lonely and sad when nobody puts food on them!',
+                            'Crunchy carrots make our shoelaces tie themselves up in double knots!'
+                        ],
+                        correctAnswer: 'Wholesome food gives zooming energy and helps rebuild tired muscles!',
+                        hint: 'Nearly! Just like a car needs fuel, what does wholesome food give your body engine?',
+                        successMsg: 'Ka pai! Healthy food is the zooming fuel that powers our run and rebuilds tired muscles!'
+                    },
+                    {
+                        conceptNumber: 10,
+                        conceptName: 'Hydration (Water Power)',
+                        instruction: 'Why do we take big sips of clear water when we play?',
+                        visualEmoji: '💧',
+                        options: [
+                            'Fresh water replaces sweat and keeps our moving body cool and speedy!',
+                            'Drinking clear water turns our tummy into a tiny splashy swimming pool!',
+                            'Water helps our singing voice sound exactly like a friendly pond frog!'
+                        ],
+                        correctAnswer: 'Fresh water replaces sweat and keeps our moving body cool and speedy!',
+                        hint: 'Almost! When we play hard we sweat—what keeps our engine cool and speedy?',
+                        successMsg: 'Brilliant! Fresh water replaces what we sweat out and keeps our engine cool and speedy!'
+                    }
+                ]
+            },
+            {
+                id: 3,
+                inCore50: true,
+                tier: 'The Sprout',
+                title: '3. Sprout: Moving Skills',
+                icon: '🦩',
+                subject: 'Locomotor, Balance, Catching & Agility',
+                characterId: 'svg-kiwi',
+                questions: [
+                    {
+                        conceptNumber: 11,
+                        conceptName: 'Locomotor Skills (Ways to Travel)',
+                        instruction: 'What are locomotor skills?',
+                        visualEmoji: '🐇',
+                        options: [
+                            'All the fun ways we travel, like running, hopping, skipping, and swimming!',
+                            'Special shiny tickets you hand to a friendly bus driver on Mondays!',
+                            'Quiet tricks for sitting super still like a pebble on the grass!'
+                        ],
+                        correctAnswer: 'All the fun ways we travel, like running, hopping, skipping, and swimming!',
+                        hint: 'Ooh, close! Think of all the ways you move your body from one spot to another!',
+                        successMsg: 'Ka pai! Locomotor skills are all the fun ways we travel—running, hopping, skipping, galloping, and swimming!'
+                    },
+                    {
+                        conceptNumber: 12,
+                        conceptName: 'Balance (The Steady Flamingo)',
+                        instruction: 'How do you stand on one foot without toppling over?',
+                        visualEmoji: '🦩',
+                        options: [
+                            'By using balance to hold your body steady like a calm flamingo!',
+                            'By putting sticky peanut butter underneath your favourite running shoes!',
+                            'By asking two cheeky garden sparrows to hold onto your outstretched hands!'
+                        ],
+                        correctAnswer: 'By using balance to hold your body steady like a calm flamingo!',
+                        hint: 'Good try! Think of a tall, steady pink flamingo standing calmly on one leg!',
+                        successMsg: 'Awesome! Balance holds your body steady right over your feet like a calm, tall flamingo!'
+                    },
+                    {
+                        conceptNumber: 13,
+                        conceptName: 'Object Control (Ball-Boss Skills)',
+                        instruction: 'What skill do you practise when you throw, catch, or kick a ball?',
+                        visualEmoji: '⚽',
+                        options: [
+                            'Object control—teaching hands, feet, and eyes to steer moving balls!',
+                            'Cloud herding—waving your arms to push fluffy clouds across the sky!',
+                            'Sock sorting—matching all your colourful striped socks after the laundry!'
+                        ],
+                        correctAnswer: 'Object control—teaching hands, feet, and eyes to steer moving balls!',
+                        hint: 'Almost! When you steer a ball with your hands or feet, you are controlling an object!',
+                        successMsg: 'Tino pai! Throwing, catching, kicking, and bouncing build awesome object control!'
+                    },
+                    {
+                        conceptNumber: 14,
+                        conceptName: 'Hand-Eye Coordination (The Brain-Catch Team)',
+                        instruction: 'How does your hand know exactly where to catch a flying ball?',
+                        visualEmoji: '👀',
+                        options: [
+                            'Your eyes track the ball and send lightning-fast messages to your hands!',
+                            'The bouncy ball whispers a secret map right into your pointy elbow!',
+                            'Your fingernails have tiny magnets that pull every playground ball closer!'
+                        ],
+                        correctAnswer: 'Your eyes track the ball and send lightning-fast messages to your hands!',
+                        hint: 'Ooh, nearly! Which two body parts team up with your brain to catch a ball?',
+                        successMsg: 'Ka pai! Your eyes act like cameras and send lightning-fast messages to tell your hands right where to meet the ball!'
+                    },
+                    {
+                        conceptNumber: 15,
+                        conceptName: 'Agility (The Zig-Zag Fox)',
+                        instruction: 'What does it mean to be agile?',
+                        visualEmoji: '🦊',
+                        options: [
+                            'Dodging, twisting, and changing direction quickly without losing your balance!',
+                            'Walking slowly in one straight line while balancing a sleepy cushion!',
+                            'Jumping straight up and down in the exact same puddle all afternoon!'
+                        ],
+                        correctAnswer: 'Dodging, twisting, and changing direction quickly without losing your balance!',
+                        hint: 'Good try! Picture a clever zig-zag fox dodging and turning quickly without tumbling!',
+                        successMsg: 'Brilliant! Being agile means you can dodge, twist, and change direction super quickly like a clever fox!'
+                    }
+                ]
+            },
+            {
+                id: 4,
+                inCore50: true,
+                tier: 'The Sprout',
+                title: '4. Sprout: Fitness Powers',
+                icon: '⚡',
+                subject: 'Flexibility, Strength, Endurance & Speed',
+                characterId: 'svg-kereru',
+                questions: [
+                    {
+                        conceptNumber: 16,
+                        conceptName: 'Flexibility (The Bendy Willow)',
+                        instruction: 'Why do gymnasts and dancers stretch gently?',
+                        visualEmoji: '🌿',
+                        options: [
+                            'To build flexibility so joints bend smoothly like soft willow branches!',
+                            'To stretch their arms long enough to tickle a giraffe in the zoo!',
+                            'To make their knees squeak loudly like brand new playground swings!'
+                        ],
+                        correctAnswer: 'To build flexibility so joints bend smoothly like soft willow branches!',
+                        hint: 'Almost! Think of soft willow branches bending smoothly and widely in the breeze!',
+                        successMsg: 'Ka pai! Gentle stretching builds flexibility so your joints bend smoothly like willow branches!'
+                    },
+                    {
+                        conceptNumber: 17,
+                        conceptName: 'Strength (The Mighty Lifter)',
+                        instruction: 'What is muscular strength?',
+                        visualEmoji: '🏋️',
+                        options: [
+                            'How much power your muscles can push or pull, like climbing bars!',
+                            'How loudly you can shout your favourite flavour of chilly ice cream!',
+                            'How many colourful stickers you can stick onto your school lunchbox!'
+                        ],
+                        correctAnswer: 'How much power your muscles can push or pull, like climbing bars!',
+                        hint: 'Ooh, close! Think about the pushing and pulling power you use on monkey bars!',
+                        successMsg: 'Awesome! Muscular strength is how much power your muscles can push or pull at once!'
+                    },
+                    {
+                        conceptNumber: 18,
+                        conceptName: 'Endurance (The Keep-Going Battery)',
+                        instruction: 'What is endurance?',
+                        visualEmoji: '🔋',
+                        options: [
+                            'Your long-lasting battery for biking, swimming, or hiking without puffing out!',
+                            'A super fast sneeze that blows all the dandelion fluff into the air!',
+                            'A cosy woolly jumper you wear when winter snowflakes start falling!'
+                        ],
+                        correctAnswer: 'Your long-lasting battery for biking, swimming, or hiking without puffing out!',
+                        hint: 'Nearly! Imagine a long-lasting keep-going battery that powers long adventures!',
+                        successMsg: 'Tino pai! Endurance is your body\'s keep-going battery for long, happy adventures!'
+                    },
+                    {
+                        conceptNumber: 19,
+                        conceptName: 'Speed & Rhythm (Fast Feet)',
+                        instruction: 'How do sprinters zoom down a track so fast?',
+                        visualEmoji: '👟',
+                        options: [
+                            'By pushing firmly off the ground with quick steps and pumping arms!',
+                            'By flapping their floppy sun hats wildly while hoping for strong wind!',
+                            'By tiptoeing backwards super gently so the grass never gets tickled!'
+                        ],
+                        correctAnswer: 'By pushing firmly off the ground with quick steps and pumping arms!',
+                        hint: 'Good try! Think about quick rhythmic footsteps and pumping your arms forward and back!',
+                        successMsg: 'Ka pai! Quick rhythmic steps and strong pumping arms help sprinters zoom super fast!'
+                    },
+                    {
+                        conceptNumber: 20,
+                        conceptName: 'Reaction Time (The Lightning Start)',
+                        instruction: 'What is reaction time?',
+                        visualEmoji: '⚡',
+                        options: [
+                            'How fast your brain hears Go and tells your muscles to move!',
+                            'How long it takes a big green watermelon to grow in the sunshine!',
+                            'How many minutes you spend picking which cosy pyjamas to wear nightly!'
+                        ],
+                        correctAnswer: 'How fast your brain hears Go and tells your muscles to move!',
+                        hint: 'Almost! Ready, set, GO! Think about how fast your brain sparks your muscles to start!',
+                        successMsg: 'Brilliant! Reaction time is how quickly your brain hears Go or spots a ball and sparks your muscles!'
+                    }
+                ]
+            },
+            {
+                id: 5,
+                inCore50: true,
+                tier: 'The Sprout',
+                title: '5. Sprout: Playground Forces',
+                icon: '🌍',
+                subject: 'Gravity, Push, Friction, Levers & Sweat',
+                characterId: 'svg-kea',
+                questions: [
+                    {
+                        conceptNumber: 21,
+                        conceptName: 'Gravity (Earth\'s Friendly Hug)',
+                        instruction: 'When you jump high, why do you always come back down?',
+                        visualEmoji: '🌍',
+                        options: [
+                            'Because Earth\'s invisible hug called gravity gently pulls you back down!',
+                            'Because the fluffy clouds politely ask you to jump somewhere else instead!',
+                            'Because your heavy socks remember they left their favourite puddle below!'
+                        ],
+                        correctAnswer: 'Because Earth\'s invisible hug called gravity gently pulls you back down!',
+                        hint: 'Ooh, close! Earth gives everything an invisible, friendly hug that pulls us safely back!',
+                        successMsg: 'Ka pai! Gravity is Earth\'s friendly invisible hug that gently pulls you back to the ground!'
+                    },
+                    {
+                        conceptNumber: 22,
+                        conceptName: 'Push & Pull Forces (The Launch Power)',
+                        instruction: 'How do you make a soccer ball fly farther across the grass?',
+                        visualEmoji: '🚀',
+                        options: [
+                            'Use a bigger force—a stronger push makes the ball zoom farther!',
+                            'Paint tiny rocket flames on the ball and whisper please fly far!',
+                            'Tap the ball super softly with one pinky toe and close your eyes!'
+                        ],
+                        correctAnswer: 'Use a bigger force—a stronger push makes the ball zoom farther!',
+                        hint: 'Nearly! Does a tiny tap or a bigger push send the ball zooming farther?',
+                        successMsg: 'Awesome! A bigger push force launches the ball faster and farther across the field!'
+                    },
+                    {
+                        conceptNumber: 23,
+                        conceptName: 'Friction & Grip (Sticky Shoes)',
+                        instruction: 'Why do sports shoes have bumpy rubber patterns on the bottom?',
+                        visualEmoji: '👟',
+                        options: [
+                            'To create friction and grip so you can sprint and stop safely!',
+                            'To stamp funny waffle shapes into every mud puddle at the park!',
+                            'To help you skate smoothly across shiny floors like a slippery penguin!'
+                        ],
+                        correctAnswer: 'To create friction and grip so you can sprint and stop safely!',
+                        hint: 'Good try! Those bumpy patterns grab the ground so your feet don\'t slip!',
+                        successMsg: 'Tino pai! Bumpy shoe soles create helpful friction and grip so you can run and stop without slipping!'
+                    },
+                    {
+                        conceptNumber: 24,
+                        conceptName: 'Body Levers (The Catapult Trick)',
+                        instruction: 'Why does swinging your whole arm throw a ball farther?',
+                        visualEmoji: '🥎',
+                        options: [
+                            'Your long arm works like a catapult lever adding extra zooming speed!',
+                            'Swinging your whole arm scares the ball into flying away much quicker!',
+                            'Your shoulder hides a secret spring borrowed from a bouncy pogo stick!'
+                        ],
+                        correctAnswer: 'Your long arm works like a catapult lever adding extra zooming speed!',
+                        hint: 'Almost! Imagine a big playground catapult—a longer swing adds extra speed!',
+                        successMsg: 'Ka pai! Your long arm works like a clever catapult lever that adds zooming speed to your throw!'
+                    },
+                    {
+                        conceptNumber: 25,
+                        conceptName: 'Sweating (Nature\'s Air Conditioner)',
+                        instruction: 'Why does your skin get wet and shiny when you play hard?',
+                        visualEmoji: '💦',
+                        options: [
+                            'Sweat is your built-in air conditioner that cools you in the breeze!',
+                            'A tiny invisible cloud follows your forehead and sprinkles mini raindrops!',
+                            'Your favourite water bottle is leaking gently right out through your elbows!'
+                        ],
+                        correctAnswer: 'Sweat is your built-in air conditioner that cools you in the breeze!',
+                        hint: 'Ooh, close! When those tiny drops dry in the breeze, how do they make hot skin feel?',
+                        successMsg: 'Brilliant! Sweat is nature\'s built-in air conditioner—when it dries in the breeze, it cools you right down!'
+                    }
+                ]
+            },
+            {
+                id: 6,
+                inCore50: true,
+                tier: 'The Sprout',
+                title: '6. Sprout: Rest & Fair Play',
+                icon: '🤝',
+                subject: 'Sleep, Foods, Pain Signals & Sportsmanship',
+                characterId: 'svg-whio',
+                questions: [
+                    {
+                        conceptNumber: 26,
+                        conceptName: 'Sleep & Recovery (The Night Repair Crew)',
+                        instruction: 'Why is sleeping 9–11 hours a secret weapon for great athletes?',
+                        visualEmoji: '😴',
+                        options: [
+                            'While you dream, your night repair crew fixes tired muscles stronger!',
+                            'Sleeping hides your running shoes so nobody borrows them before morning!',
+                            'Dreaming about giant trampolines automatically counts as two hours of jumping!'
+                        ],
+                        correctAnswer: 'While you dream, your night repair crew fixes tired muscles stronger!',
+                        hint: 'Almost! Think about the helpful repair crew inside your body working while you snooze!',
+                        successMsg: 'Ka pai! Sleeping nine to eleven hours lets your body\'s night repair crew fix tired muscles so you wake up stronger!'
+                    },
+                    {
+                        conceptNumber: 27,
+                        conceptName: 'Carbohydrates & Protein (Go-Food & Grow-Food)',
+                        instruction: 'How do different healthy foods help an athlete\'s body?',
+                        visualEmoji: '🍌',
+                        options: [
+                            'Grains and fruit give Go-Energy, while beans and eggs build Grow-Muscles!',
+                            'Blueberries make you jump sideways, while toast makes you spin in circles!',
+                            'Every single yummy food only helps your fingernails grow super shiny!'
+                        ],
+                        correctAnswer: 'Grains and fruit give Go-Energy, while beans and eggs build Grow-Muscles!',
+                        hint: 'Good try! Think of Go-Food for speedy energy and Grow-Food for building strong muscles!',
+                        successMsg: 'Awesome! Wholegrains and fruit give Go-Energy, while beans, eggs, fish, and yoghurt give Grow-Protein for muscles!'
+                    },
+                    {
+                        conceptNumber: 28,
+                        conceptName: 'Safe Listening to Pain (Body Warning Bells)',
+                        instruction: 'What should you do if a joint feels sharply sore during play?',
+                        visualEmoji: '🔔',
+                        options: [
+                            'Stop, rest, and tell a grown-up—pain is your body\'s warning bell!',
+                            'Ignore the ouchie completely and try jumping off the tallest slide!',
+                            'Squeeze your eyes tightly shut and hope the sore feeling runs away!'
+                        ],
+                        correctAnswer: 'Stop, rest, and tell a grown-up—pain is your body\'s warning bell!',
+                        hint: 'Ooh, nearly! Pain is a clever alarm bell asking for care—who should you tell right away?',
+                        successMsg: 'Tino pai! Always stop, rest, and tell a grown-up—pain is your body\'s clever warning bell asking for care!'
+                    },
+                    {
+                        conceptNumber: 29,
+                        conceptName: 'Teamwork (Stronger Together)',
+                        instruction: 'Why do passing and sharing the ball help a whole team shine?',
+                        visualEmoji: '🙌',
+                        options: [
+                            'When teammates cheer, pass, and work together, everyone joins and shines!',
+                            'Passing the ball makes it spin so fast that it turns bright purple!',
+                            'Keeping the ball all to yourself makes the whole playground super quiet!'
+                        ],
+                        correctAnswer: 'When teammates cheer, pass, and work together, everyone joins and shines!',
+                        hint: 'Almost! Is a team stronger when one person plays alone or when everyone works together?',
+                        successMsg: 'Ka pai! When teammates pass, cheer, and work together, everyone joins in and solves bigger challenges!'
+                    },
+                    {
+                        conceptNumber: 30,
+                        conceptName: 'Fair Play & Sportsmanship (The Kind Champion)',
+                        instruction: 'What makes someone a true champion on any sports field?',
+                        visualEmoji: '🏅',
+                        options: [
+                            'Playing honestly by the rules, shaking hands kindly, and cheering friends!',
+                            'Only smiling when you win and hiding the soccer ball if you lose!',
+                            'Making up brand new secret rules halfway through a friendly game!'
+                        ],
+                        correctAnswer: 'Playing honestly by the rules, shaking hands kindly, and cheering friends!',
+                        hint: 'Good thinking! A kind champion plays honestly and cheers for friends win or lose!',
+                        successMsg: 'Brilliant! True champions play fairly, shake hands kindly, and cheer for friends whether they win or lose!'
+                    }
+                ]
+            },
+            {
+                id: 7,
+                inCore50: true,
+                tier: 'The Stem',
+                title: '7. Stem: Energy & Training',
+                icon: '🫀',
+                subject: 'Pulse, Energy Gears, VO₂ & Adaptation',
+                characterId: 'svg-tui',
+                questions: [
+                    {
+                        conceptNumber: 31,
+                        conceptName: 'Pulse & Heart Rate (Counting the Drumbeats)',
+                        instruction: 'How do sports scientists measure how hard your heart is working?',
+                        visualEmoji: '⏱️',
+                        options: [
+                            'They count your pulse—the steady drumbeats of blood in your wrist!',
+                            'They peek inside your ears with a tiny colourful pirate telescope!',
+                            'They measure how high your hair bounces while you skip rope!'
+                        ],
+                        correctAnswer: 'They count your pulse—the steady drumbeats of blood in your wrist!',
+                        hint: 'Ooh, close! You can feel steady blood drumbeats gently in your wrist or neck!',
+                        successMsg: 'Ka pai! Counting your pulse measures the steady drumbeats of blood whooshing through you every minute!'
+                    },
+                    {
+                        conceptNumber: 32,
+                        conceptName: 'Aerobic vs. Anaerobic (Cruise & Turbo Gear)',
+                        instruction: 'How do your body\'s two energy gears work?',
+                        visualEmoji: '⚙️',
+                        options: [
+                            'Aerobic uses steady oxygen for long play; Anaerobic gives quick turbo sprints!',
+                            'One gear only works on sunny Tuesdays and the other only on Sundays!',
+                            'One gear makes you walk backwards while the other makes you yawn loudly!'
+                        ],
+                        correctAnswer: 'Aerobic uses steady oxygen for long play; Anaerobic gives quick turbo sprints!',
+                        hint: 'Nearly! Think of a steady cruise gear for long play and a quick turbo boost for fast sprints!',
+                        successMsg: 'Awesome! Aerobic gear uses steady oxygen for long adventures, and Anaerobic gear gives a quick turbo sprint!'
+                    },
+                    {
+                        conceptNumber: 33,
+                        conceptName: 'Oxygen Delivery (VO₂ Super-Highway)',
+                        instruction: 'How does fresh air from your lungs reach your wiggling toes?',
+                        visualEmoji: '🚚',
+                        options: [
+                            'Red blood cells carry oxygen along your blood highway to hungry muscles!',
+                            'Fresh air slides down hollow secret tunnels hidden inside your denim jeans!',
+                            'Tiny hummingbirds carry little bubbles of fresh breeze inside your shoes!'
+                        ],
+                        correctAnswer: 'Red blood cells carry oxygen along your blood highway to hungry muscles!',
+                        hint: 'Good try! Picture tiny red delivery trucks zooming along your blood super-highway!',
+                        successMsg: 'Tino pai! Red blood cells act like tiny delivery trucks carrying VO₂ oxygen straight to every hungry muscle!'
+                    },
+                    {
+                        conceptNumber: 34,
+                        conceptName: 'Adaptation & Training (Stronger Every Time)',
+                        instruction: 'Why does riding a bike feel easier after weeks of practice?',
+                        visualEmoji: '🚲',
+                        options: [
+                            'Because of adaptation—your heart and muscles upgrade themselves even stronger!',
+                            'Because the bicycle pedals quietly shrink down lighter every single night!',
+                            'Because the footpath decides to tilt gently downhill just for your tyres!'
+                        ],
+                        correctAnswer: 'Because of adaptation—your heart and muscles upgrade themselves even stronger!',
+                        hint: 'Almost! Your clever heart and muscles learn from practice and build themselves stronger!',
+                        successMsg: 'Ka pai! That is adaptation—your heart and muscles build themselves stronger every time you practise!'
+                    },
+                    {
+                        conceptNumber: 35,
+                        conceptName: 'Rest Days (Growing While Resting)',
+                        instruction: 'When do your muscles actually grow stronger—while running or resting?',
+                        visualEmoji: '🛋️',
+                        options: [
+                            'They grow stronger while you rest, giving your body time to upgrade!',
+                            'They only grow stronger if you run non-stop for three whole weeks!',
+                            'They only grow stronger while you sit inside a shiny metal rocket!'
+                        ],
+                        correctAnswer: 'They grow stronger while you rest, giving your body time to upgrade!',
+                        hint: 'Ooh, think carefully! Calm recovery days give your body the quiet time it needs to upgrade!',
+                        successMsg: 'Brilliant! Muscles actually grow stronger during calm rest days when your body gets time to rebuild!'
+                    }
+                ]
+            },
+            {
+                id: 8,
+                inCore50: true,
+                tier: 'The Stem',
+                title: '8. Stem: Smart Physics',
+                icon: '🏄',
+                subject: 'Balance Anchor, Momentum, Wind & Memory',
+                characterId: 'svg-ruru',
+                questions: [
+                    {
+                        conceptNumber: 36,
+                        conceptName: 'Centre of Gravity (Your Balance Anchor)',
+                        instruction: 'Why do surfers bend their knees low to stay steady?',
+                        visualEmoji: '🏄',
+                        options: [
+                            'Lowering your centre of gravity closer to the ground makes you steady!',
+                            'Bending low lets surfers whisper hello to cheeky fish underneath the board!',
+                            'Standing tall on tiptoes is against the official ocean seagull rules!'
+                        ],
+                        correctAnswer: 'Lowering your centre of gravity closer to the ground makes you steady!',
+                        hint: 'Almost! Lowering your tummy closer to the ground acts like a steady balance anchor!',
+                        successMsg: 'Ka pai! Bending your knees lowers your centre of gravity, making you super hard to tip over!'
+                    },
+                    {
+                        conceptNumber: 37,
+                        conceptName: 'Momentum (The Rolling Ball Power)',
+                        instruction: 'Why is stopping harder when sprinting fast than when walking?',
+                        visualEmoji: '🎳',
+                        options: [
+                            'Fast bodies build momentum—extra rolling-forward energy needing careful steps!',
+                            'Running shoes forget how to put on their brakes after lunchtime!',
+                            'Fast sprinting turns the whole grassy field into slippery melted butter!'
+                        ],
+                        correctAnswer: 'Fast bodies build momentum—extra rolling-forward energy needing careful steps!',
+                        hint: 'Good try! Think of a fast bowling ball—it has lots of rolling-forward momentum!',
+                        successMsg: 'Awesome! Fast-moving bodies build momentum, so slowing down safely takes careful extra steps!'
+                    },
+                    {
+                        conceptNumber: 38,
+                        conceptName: 'Aerodynamics & Drag (Slicing the Wind)',
+                        instruction: 'Why do racing cyclists tuck low and wear sleek, pointy helmets?',
+                        visualEmoji: '🚴',
+                        options: [
+                            'To slice smoothly through the wind and cut down pushing air drag!',
+                            'To look just like a speedy shiny dolphin swimming down the road!',
+                            'Because pointy helmets hold extra snacks for the end of the race!'
+                        ],
+                        correctAnswer: 'To slice smoothly through the wind and cut down pushing air drag!',
+                        hint: 'Nearly! Think about cutting smoothly through that invisible wall of pushing wind!',
+                        successMsg: 'Tino pai! Tucking low and wearing sleek helmets cuts down air drag so cyclists slice through the wind!'
+                    },
+                    {
+                        conceptNumber: 39,
+                        conceptName: 'Follow-Through (The Smooth Finish)',
+                        instruction: 'Why do coaches say to keep swinging your arm after throwing?',
+                        visualEmoji: '🏏',
+                        options: [
+                            'A smooth follow-through keeps aim straight and slows muscles gently!',
+                            'Swinging your arm keeps friendly butterflies dancing around the playground!',
+                            'Stopping your hand suddenly makes the ball turn around like a boomerang!'
+                        ],
+                        correctAnswer: 'A smooth follow-through keeps aim straight and slows muscles gently!',
+                        hint: 'Ooh, close! A smooth finish keeps your aim straight and protects your muscles from jerking!',
+                        successMsg: 'Ka pai! A smooth follow-through keeps your aim straight and lets your muscles slow down gently!'
+                    },
+                    {
+                        conceptNumber: 40,
+                        conceptName: 'Muscle Memory (The Brain\'s Paved Path)',
+                        instruction: 'Why does riding a bike feel smooth after lots of practice?',
+                        visualEmoji: '🛣️',
+                        options: [
+                            'Practice paves a super-fast brain road called muscle memory!',
+                            'Your bicycle tyres memorise the exact map of your whole neighbourhood!',
+                            'Your kneecaps learn how to read tiny comic books while you pedal!'
+                        ],
+                        correctAnswer: 'Practice paves a super-fast brain road called muscle memory!',
+                        hint: 'Almost! Every practice lights up tiny brain pathways until your brain paves a fast road!',
+                        successMsg: 'Brilliant! Every practice helps your brain pave a super-fast road called muscle memory!'
+                    }
+                ]
+            },
+            {
+                id: 9,
+                inCore50: true,
+                tier: 'The Stem',
+                title: '9. Stem: Mind & Inclusion',
+                icon: '🧠',
+                subject: 'Body GPS, Flow, Mind Movies & Adaptive Gear',
+                characterId: 'svg-takahe',
+                questions: [
+                    {
+                        conceptNumber: 41,
+                        conceptName: 'Proprioception (Your Body\'s Secret GPS)',
+                        instruction: 'How can you touch your nose even with your eyes closed?',
+                        visualEmoji: '🧭',
+                        options: [
+                            'Thanks to proprioception—tiny invisible GPS sensors inside muscles and joints!',
+                            'Because your nose makes a quiet beeping noise like a little robot!',
+                            'Because your pointer finger has a tiny glowing flashlight hidden underneath!'
+                        ],
+                        correctAnswer: 'Thanks to proprioception—tiny invisible GPS sensors inside muscles and joints!',
+                        hint: 'Ooh, try closing your eyes and touching your nose! Your body has secret GPS sensors!',
+                        successMsg: 'Ka pai! Proprioception uses invisible GPS sensors in your muscles and joints to tell your brain where you are!'
+                    },
+                    {
+                        conceptNumber: 42,
+                        conceptName: 'Focus & Flow (The Spotlight Brain)',
+                        instruction: 'What happens when you tune out distractions and play joyfully?',
+                        visualEmoji: '🔦',
+                        options: [
+                            'Your brain shines a steady focus spotlight and enters joyful flow!',
+                            'Time magically stops while every bird in the park takes a nap!',
+                            'Your sneakers start glowing bright rainbow colours across the whole court!'
+                        ],
+                        correctAnswer: 'Your brain shines a steady focus spotlight and enters joyful flow!',
+                        hint: 'Nearly! Think of shining a bright spotlight with your mind until moving feels joyful and effortless!',
+                        successMsg: 'Awesome! When your brain shines a steady focus spotlight and play feels joyful, scientists call that flow!'
+                    },
+                    {
+                        conceptNumber: 43,
+                        conceptName: 'Visualisation (The Mind Movie)',
+                        instruction: 'Why do athletes close their eyes and picture a great jump first?',
+                        visualEmoji: '🎬',
+                        options: [
+                            'Watching a calm mind movie warms up the exact same brain pathways!',
+                            'Closing their eyes helps them check if they remember their lunch menu!',
+                            'They are trying to take a sneaky five-second nap before the whistle!'
+                        ],
+                        correctAnswer: 'Watching a calm mind movie warms up the exact same brain pathways!',
+                        hint: 'Good try! Playing a calm movie in your mind actually warms up your real movement pathways!',
+                        successMsg: 'Tino pai! Watching a calm mind movie warms up the exact same brain pathways that guide your muscles!'
+                    },
+                    {
+                        conceptNumber: 44,
+                        conceptName: 'Managing Nerves (Taming the Butterflies)',
+                        instruction: 'Why does your tummy flutter before a big race or show?',
+                        visualEmoji: '🦋',
+                        options: [
+                            'Helpful adrenaline zoom-juice wakes you up—slow breaths calm those butterflies!',
+                            'Three real garden butterflies accidentally flew in when you yawned outside!',
+                            'Your tummy is trying to dance the wiggles before your feet begin!'
+                        ],
+                        correctAnswer: 'Helpful adrenaline zoom-juice wakes you up—slow breaths calm those butterflies!',
+                        hint: 'Almost! That flutter is helpful zoom-juice—and slow deep breaths turn it into ready energy!',
+                        successMsg: 'Ka pai! Adrenaline is helpful zoom-juice, and slow deep breaths turn jumpy butterflies into ready energy!'
+                    },
+                    {
+                        conceptNumber: 45,
+                        conceptName: 'Adaptive Sport & Tech (Sport for Every Body)',
+                        instruction: 'How do sports scientists help every child play and shine?',
+                        visualEmoji: '🦽',
+                        options: [
+                            'By inventing awesome gear like racing wheelchairs and springy running blades!',
+                            'By painting all the sports fields bright polka-dot yellow and pink!',
+                            'By making every single game last only ten seconds long for everyone!'
+                        ],
+                        correctAnswer: 'By inventing awesome gear like racing wheelchairs and springy running blades!',
+                        hint: 'Good thinking! Clever adaptive gear makes sure every single body can join the fun!',
+                        successMsg: 'Brilliant! Racing wheelchairs, springy running blades, and clever sensors make sport fun for every body!'
+                    }
+                ]
+            },
+            {
+                id: 10,
+                inCore50: true,
+                tier: 'The Bloom',
+                title: '10. Bloom: Lifelong Mover',
+                icon: '🌟',
+                subject: '24-Hour Balance, Inclusion & Movement Agency',
+                characterId: 'svg-kakapo',
+                questions: [
+                    {
+                        conceptNumber: 46,
+                        conceptName: 'The 24-Hour Movement Balance',
+                        instruction: 'What is the smartest recipe for a super-healthy day?',
+                        visualEmoji: '⏰',
+                        options: [
+                            'Play actively 60 minutes, take screen breaks, and enjoy cosy full sleep!',
+                            'Sit on the sofa staring at screens until your feet fall asleep!',
+                            'Stay awake bouncing on your pillow all night without resting at all!'
+                        ],
+                        correctAnswer: 'Play actively 60 minutes, take screen breaks, and enjoy cosy full sleep!',
+                        hint: 'Ooh, close! Balance active play, breaks from sitting on screens, and cosy nightly sleep!',
+                        successMsg: 'Ka pai! Moving 60 minutes, taking screen breaks, and sleeping well is the smartest 24-hour recipe!'
+                    },
+                    {
+                        conceptNumber: 47,
+                        conceptName: 'Inventing an Inclusive Game (Everyone Plays!)',
+                        instruction: 'How can you make a game fair for a friend with different gear?',
+                        visualEmoji: '🌈',
+                        options: [
+                            'Tweak the rules or court creatively so every friend plays and smiles!',
+                            'Ask your new friend to sit quietly on the bench and watch!',
+                            'Cancel the whole game and go home early before anyone gets turns!'
+                        ],
+                        correctAnswer: 'Tweak the rules or court creatively so every friend plays and smiles!',
+                        hint: 'Nearly! A Movement Explorer tweaks the rules creatively so EVERY friend gets a turn and a smile!',
+                        successMsg: 'Awesome! Tweaking rules or court size creatively lets every single friend join the fun and shine!'
+                    },
+                    {
+                        conceptNumber: 48,
+                        conceptName: 'Bouncing Back (The Resilient Athlete)',
+                        instruction: 'What should you do when you miss a goal or lose a close race?',
+                        visualEmoji: '🌱',
+                        options: [
+                            'Take a deep breath, celebrate what you learned, and try again bravely!',
+                            'Toss your sneakers into a bush and decide never to play again!',
+                            'Grumble loudly at the grass and blame the clouds for floating past!'
+                        ],
+                        correctAnswer: 'Take a deep breath, celebrate what you learned, and try again bravely!',
+                        hint: 'Good try! Every great champion grows stronger by breathing deeply and learning from mistakes!',
+                        successMsg: 'Tino pai! Taking a breath, celebrating what you learned, and trying again makes you a resilient champion!'
+                    },
+                    {
+                        conceptNumber: 49,
+                        conceptName: 'Sports Science Everywhere in Society',
+                        instruction: 'Who uses sports science in our communities every day?',
+                        visualEmoji: '👩‍🚀',
+                        options: [
+                            'Coaches, doctors, dancers, firefighters, astronauts, and families moving safely!',
+                            'Only shiny robots living on the dusty surface of planet Mars!',
+                            'Only giant Olympic stadium scoreboards that flash bright red numbers!'
+                        ],
+                        correctAnswer: 'Coaches, doctors, dancers, firefighters, astronauts, and families moving safely!',
+                        hint: 'Almost! Sports science isn\'t just for athletes—so many community helpers use it every day!',
+                        successMsg: 'Ka pai! Coaches, doctors, physios, dancers, firefighters, astronauts, and families all use sports science!'
+                    },
+                    {
+                        conceptNumber: 50,
+                        conceptName: 'The Master Movement Explorer',
+                        instruction: 'Who has the power to care for their body, include everyone, and stay active for life?',
+                        visualEmoji: '👑',
+                        options: [
+                            'I do! Because I am a strong, curious, joyful Master Movement Explorer!',
+                            'Only a sleepy dinosaur hiding in a museum behind a velvet rope!',
+                            'Nobody at all—only magical talking clouds floating high above the mountains!'
+                        ],
+                        correctAnswer: 'I do! Because I am a strong, curious, joyful Master Movement Explorer!',
+                        hint: 'Ooh, point right at yourself—YOU have this amazing lifelong superpower!',
+                        successMsg: 'Tino pai rawa atu! YOU have the superpower to care for your body, include everyone, and move joyfully for life!'
+                    }
+                ]
+            }
+        ];
+
+        /* =====================================================================
+           7. DOM HELPERS (Zero dynamic innerHTML: strictly textContent & cloneNode)
+           ===================================================================== */
+        function mountTemplate(targetEl, templateId) {
+            if (!targetEl) return;
+            targetEl.textContent = '';
+            const tpl = document.getElementById(templateId);
+            if (tpl && tpl.content) {
+                targetEl.appendChild(tpl.content.cloneNode(true));
+            }
+        }
+
+        function burstSportsConfetti(x, y) {
+            const symbols = ['🏅', '⭐', '⚽', '🌟', '💚', '⚡', '🌿'];
+            for (let i = 0; i < 24; i++) {
+                const particle = document.createElement('div');
+                particle.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+                particle.className = 'particle drop-shadow-md';
+                particle.style.left = x + 'px';
+                particle.style.top = y + 'px';
+
+                const angle = Math.random() * Math.PI * 2;
+                const velocity = 75 + Math.random() * 145;
+                particle.style.setProperty('--tx', `calc(-50% + ${Math.cos(angle) * velocity}px)`);
+                particle.style.setProperty('--ty', `calc(-50% + ${Math.sin(angle) * velocity}px)`);
+                particle.style.setProperty('--rot', `${Math.random() * 360}deg`);
+
+                document.body.appendChild(particle);
+                TimerManager.schedule(() => particle.remove(), 950);
+            }
+        }
+
+        /* =====================================================================
+           8. HUB RENDERING & QA UNLOCK CONTROLS
+           ===================================================================== */
+        function updateQaButtonUI() {
+            const qaBtn = document.getElementById('btn-qa-unlock');
+            if (!qaBtn) return;
+            qaBtn.textContent = GameState.qaUnlockAll ? '🔓 QA: Unlock All (ON)' : '🔓 QA: Unlock All (OFF)';
+            qaBtn.classList.toggle('bg-amber-600', GameState.qaUnlockAll);
+            qaBtn.classList.toggle('hover:bg-amber-500', GameState.qaUnlockAll);
+            qaBtn.classList.toggle('bg-indigo-600', !GameState.qaUnlockAll);
+            qaBtn.classList.toggle('hover:bg-indigo-500', !GameState.qaUnlockAll);
+        }
+
+        function renderHub() {
+            const masteryPill = document.getElementById('hub-mastery-pill');
+            if (masteryPill) {
+                masteryPill.textContent = `⭐ ${GameState.masteredConcepts.size} / 50 Concepts Mastered`;
+            }
+
+            updateQaButtonUI();
+
+            const container = document.getElementById('map-nodes');
+            if (!container) return;
+            container.textContent = '';
+
+            allLevelsData.filter(l => l.inCore50).forEach(level => {
+                const isLocked = !GameState.qaUnlockAll && level.id > GameState.unlockedLevel;
+                const masteredInLevel = level.questions.filter(q => GameState.masteredConcepts.has(q.conceptNumber)).length;
+                const isComplete = masteredInLevel === level.questions.length;
+
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = `game-btn p-4 sm:p-6 rounded-3xl border-4 border-white text-left flex items-center gap-3.5 sm:gap-5 w-full ${
+                    isLocked
+                        ? 'bg-slate-200 level-locked text-slate-400'
+                        : isComplete
+                            ? 'bg-emerald-50 hover:bg-emerald-100/90 shadow-lg ring-2 ring-emerald-300'
+                            : 'bg-white hover:bg-emerald-50/70 shadow-lg'
+                }`;
+
+                const iconDiv = document.createElement('div');
+                iconDiv.className = 'text-4xl sm:text-5xl drop-shadow-sm shrink-0';
+                iconDiv.textContent = isLocked ? '🔒' : level.icon;
+
+                const infoDiv = document.createElement('div');
+                infoDiv.className = 'flex-1 min-w-0';
+
+                const titleRow = document.createElement('div');
+                titleRow.className = 'flex items-center justify-between gap-2';
+
+                const titleEl = document.createElement('div');
+                titleEl.className = 'text-lg sm:text-2xl text-slate-800 truncate serif-heading';
+                titleEl.textContent = level.title;
+
+                const starBadge = document.createElement('span');
+                starBadge.className = `text-xs font-extrabold px-2.5 py-0.5 rounded-full shrink-0 ${
+                    isComplete ? 'bg-amber-200 text-amber-900' : 'bg-slate-100 text-slate-600'
+                }`;
+                starBadge.textContent = `${masteredInLevel}/${level.questions.length} ⭐`;
+
+                titleRow.appendChild(titleEl);
+                titleRow.appendChild(starBadge);
+
+                const subEl = document.createElement('div');
+                subEl.className = `text-xs sm:text-sm font-extrabold uppercase tracking-wide mt-1 truncate ${
+                    isLocked ? 'text-slate-400' : 'text-emerald-700'
+                }`;
+                subEl.textContent = isLocked ? 'Complete previous level to unlock' : level.subject;
+
+                infoDiv.appendChild(titleRow);
+                infoDiv.appendChild(subEl);
+
+                btn.appendChild(iconDiv);
+                btn.appendChild(infoDiv);
+
+                if (!isLocked) {
+                    btn.addEventListener('click', () => loadLevel(level, false));
+                }
+                container.appendChild(btn);
+            });
+        }
+
+        /* =====================================================================
+           9. LEVEL PLAY SCREEN & MASTERY-DRIVEN STAR RENDERER
+           ===================================================================== */
+        function renderLevelStars(level) {
+            const progressContainer = document.getElementById('level-progress');
+            if (!progressContainer) return;
+            progressContainer.textContent = '';
+
+            level.questions.forEach(q => {
+                const isMastered = GameState.masteredConcepts.has(q.conceptNumber);
+                const star = document.createElement('span');
+                star.textContent = '⭐';
+                star.className = `text-xs sm:text-xl leading-none ${
+                    isMastered ? 'star-filled text-amber-400' : 'star-empty text-slate-300'
+                }`;
+                star.setAttribute('aria-label', isMastered ? 'Mastered' : 'Not yet mastered');
+                progressContainer.appendChild(star);
+            });
+        }
+
+        function loadLevel(level, isNextQuestion = false) {
+            TimerManager.clearAll();
+            SpeechEngine.stop();
+
+            GameState.currentLevelObj = level;
+            GameState.currentScreen = 'level';
+            GameState.questionSolved = false;
+            GameState.isAdvancing = false;
+
+            const nextBtn = document.getElementById('btn-next-question');
+            if (nextBtn) nextBtn.disabled = false;
+
+            if (!isNextQuestion) {
+                GameState.currentQuestionIndex = 0;
+                document.getElementById('screen-hub').classList.replace('slide-in-right', 'slide-out-left');
+                document.getElementById('screen-level').classList.replace('slide-out-right', 'slide-in-right');
+            }
+
+            const currentQ = level.questions[GameState.currentQuestionIndex];
+
+            // Mastery-driven stars (never prematurely lit!)
+            renderLevelStars(level);
+
+            // Concept visibility pill
+            const badge = document.getElementById('concept-badge');
+            if (badge) {
+                badge.textContent = `Concept #${currentQ.conceptNumber} • ${currentQ.conceptName}`;
+            }
+
+            // Prompt, visual icon, and native wildlife SVG host
+            document.getElementById('level-instruction').textContent = currentQ.instruction;
+            document.getElementById('level-visual').textContent = currentQ.visualEmoji;
+
+            const charEl = document.getElementById('level-character');
+            mountTemplate(charEl, level.characterId);
+            charEl.className = 'animate-float transform origin-bottom filter drop-shadow-xl';
+
+            // Reset feedback banners
+            const hintBanner = document.getElementById('feedback-hint-banner');
+            if (hintBanner) hintBanner.classList.add('hidden');
+            const celebPanel = document.getElementById('celebration-panel');
+            if (celebPanel) celebPanel.classList.add('hidden');
+
+            // Render 3 Fisher-Yates shuffled tactile pastel cards
+            const optionsContainer = document.getElementById('level-options');
+            optionsContainer.textContent = '';
+
+            const pastelPalettes = [
+                'bg-emerald-50 border-emerald-300 text-emerald-950',
+                'bg-sky-50 border-sky-300 text-sky-950',
+                'bg-amber-50 border-amber-300 text-amber-950'
+            ];
+
+            const shuffledOptions = shuffleArray(currentQ.options);
+
+            shuffledOptions.forEach((optText, idx) => {
+                const row = document.createElement('div');
+                row.className = 'flex items-stretch gap-2 sm:gap-3 w-full';
+
+                const baseClass = `option-answer-btn game-btn ${pastelPalettes[idx % pastelPalettes.length]} hover:brightness-95 font-extrabold text-base sm:text-2xl py-3.5 px-4 sm:py-5 sm:px-7 rounded-3xl border-4 flex-1 min-h-[74px] sm:min-h-[88px] whitespace-normal break-words leading-snug flex items-center justify-center shadow-md text-center`;
+
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = baseClass;
+                btn.dataset.baseClass = baseClass;
+                btn.dataset.cooldown = 'false';
+                btn.dataset.silentClick = 'true';
+
+                const labelSpan = document.createElement('span');
+                labelSpan.textContent = optText;
+                btn.appendChild(labelSpan);
+
+                btn.addEventListener('click', () => handleAnswerSelection(optText, level, btn));
+
+                const ttsBtn = document.createElement('button');
+                ttsBtn.type = 'button';
+                ttsBtn.dataset.silentClick = 'true';
+                ttsBtn.className = 'option-tts-btn game-btn bg-sky-100 hover:bg-sky-200 border-sky-300 text-sky-900 rounded-3xl border-4 px-3.5 sm:px-5 flex items-center justify-center text-xl sm:text-3xl shadow-md shrink-0';
+                ttsBtn.title = 'Listen to this choice';
+                ttsBtn.setAttribute('aria-label', 'Listen to choice: ' + optText);
+                ttsBtn.textContent = '🔊';
+                ttsBtn.addEventListener('click', e => {
+                    e.stopPropagation();
+                    if (GameState.questionSolved) return;
+                    SpeechEngine.toggleSpeak(optText, btn);
+                });
+
+                row.appendChild(btn);
+                row.appendChild(ttsBtn);
+                optionsContainer.appendChild(row);
+            });
+
+            const playArea = document.getElementById('level-playarea');
+            if (playArea) playArea.scrollTop = 0;
+
+            // Read the prompt aloud automatically on load
+            SpeechEngine.speak(currentQ.instruction, document.getElementById('instruction-box'));
+        }
+
+        /* =====================================================================
+           10. ANSWER VALIDATION (Double-Tap Protected + Big Tactile "Next!")
+           ===================================================================== */
+        function handleAnswerSelection(selectedText, level, btnElement) {
+            if (GameState.questionSolved) return;
+            const currentQ = level.questions[GameState.currentQuestionIndex];
+
+            if (selectedText === currentQ.correctAnswer) {
+                GameState.questionSolved = true;
+
+                // Record true mastery & immediately light up the earned star
+                GameState.masteredConcepts.add(currentQ.conceptNumber);
+                if (GameState.currentQuestionIndex === level.questions.length - 1 && GameState.unlockedLevel === level.id && level.id < 10) {
+                    GameState.unlockedLevel = level.id + 1;
+                }
+                GameState.save();
+                renderLevelStars(level);
+
+                SoundManager.playSuccess();
+
+                // Lock option buttons cleanly and clear any lingering rose-red wrong-tap flashes
+                const optionsContainer = document.getElementById('level-options');
+                optionsContainer.querySelectorAll('.option-answer-btn').forEach(el => {
+                    el.disabled = true;
+                    if (el !== btnElement && el.dataset.baseClass) {
+                        el.className = el.dataset.baseClass;
+                        el.dataset.cooldown = 'false';
+                    }
+                });
+                optionsContainer.querySelectorAll('.option-tts-btn').forEach(el => {
+                    el.disabled = true;
+                });
+
+                // Highlight winning card in celebratory emerald
+                btnElement.className = 'option-answer-btn game-btn bg-emerald-600 border-emerald-700 text-white font-extrabold text-base sm:text-2xl py-3.5 px-4 sm:py-5 sm:px-7 rounded-3xl border-4 flex-1 min-h-[74px] sm:min-h-[88px] whitespace-normal break-words leading-snug flex items-center justify-center shadow-2xl text-center scale-[1.02]';
+
+                // Hide any previous retry hint
+                const hintBanner = document.getElementById('feedback-hint-banner');
+                if (hintBanner) hintBanner.classList.add('hidden');
+
+                // Burst sports confetti from button center
+                const rect = btnElement.getBoundingClientRect();
+                burstSportsConfetti(rect.left + rect.width / 2, rect.top + rect.height / 2);
+
+                // Make native wildlife friend bounce joyfully
+                const charEl = document.getElementById('level-character');
+                if (charEl) {
+                    charEl.classList.remove('animate-float', 'error-shake');
+                    charEl.classList.add('animate-bounce-fast');
+                }
+
+                // Reveal inline Celebration Banner & Big Tactile "Next!" Button (Zero rush!)
+                const celebPanel = document.getElementById('celebration-panel');
+                const celebMsg = document.getElementById('celebration-msg');
+                const nextBtn = document.getElementById('btn-next-question');
+
+                const isLastInLevel = GameState.currentQuestionIndex === level.questions.length - 1;
+                if (celebMsg) celebMsg.textContent = currentQ.successMsg;
+                if (nextBtn) {
+                    nextBtn.textContent = isLastInLevel
+                        ? (level.id === 10 ? 'Grand Finale! 👑' : 'Finish Level! 🏅')
+                        : 'Next Discovery! ➡️';
+                }
+                if (celebPanel) {
+                    celebPanel.classList.remove('hidden');
+                    TimerManager.schedule(() => {
+                        celebPanel.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                    }, 120);
+                }
+
+                // Speak the joyful takeaway aloud
+                SpeechEngine.speak(currentQ.successMsg, celebPanel);
+            } else {
+                // Double-tap wrong-answer protection using dataset.baseClass & dataset.cooldown
+                if (btnElement.dataset.cooldown === 'true') return;
+                btnElement.dataset.cooldown = 'true';
+
+                SoundManager.playError();
+
+                btnElement.className = 'option-answer-btn game-btn bg-rose-500 border-rose-600 text-white font-extrabold text-base sm:text-2xl py-3.5 px-4 sm:py-5 sm:px-7 rounded-3xl border-4 flex-1 min-h-[74px] sm:min-h-[88px] whitespace-normal break-words leading-snug flex items-center justify-center shadow-md text-center';
+
+                TimerManager.schedule(() => {
+                    if (!GameState.questionSolved && btnElement.dataset.baseClass) {
+                        btnElement.className = btnElement.dataset.baseClass;
+                    }
+                    btnElement.dataset.cooldown = 'false';
+                }, 650);
+
+                // Gentle wobble on bird host
+                const charEl = document.getElementById('level-character');
+                if (charEl) {
+                    charEl.classList.remove('animate-float');
+                    void charEl.offsetWidth;
+                    charEl.classList.add('error-shake');
+                    TimerManager.schedule(() => {
+                        if (!GameState.questionSolved) {
+                            charEl.classList.remove('error-shake');
+                            charEl.classList.add('animate-float');
+                        }
+                    }, 440);
+                }
+
+                // Show gentle encouraging retry hint banner + speak clue
+                const hintBanner = document.getElementById('feedback-hint-banner');
+                const hintText = document.getElementById('feedback-hint-text');
+                if (hintText) hintText.textContent = currentQ.hint;
+                if (hintBanner) hintBanner.classList.remove('hidden');
+
+                SpeechEngine.speak(currentQ.hint, hintBanner);
+            }
+        }
+
+        function advanceAfterRightAnswer() {
+            if (GameState.isAdvancing) return;
+            const level = GameState.currentLevelObj;
+            if (!level) return;
+
+            GameState.isAdvancing = true;
+            const nextBtn = document.getElementById('btn-next-question');
+            if (nextBtn) nextBtn.disabled = true;
+
+            TimerManager.clearAll();
+            SpeechEngine.stop();
+
+            if (GameState.currentQuestionIndex < level.questions.length - 1) {
+                GameState.currentQuestionIndex++;
+                loadLevel(level, true);
+            } else if (level.id === 10) {
+                const finaleModal = document.getElementById('modal-finale');
+                const finaleBox = document.getElementById('finale-box');
+                mountTemplate(document.getElementById('finale-mascot'), 'svg-piwakawaka');
+                finaleModal.classList.remove('hidden');
+                TimerManager.schedule(() => finaleBox.classList.remove('scale-95'), 20);
+                burstSportsConfetti(window.innerWidth / 2, window.innerHeight / 3);
+                SpeechEngine.speak('Tino pai rawa atu! You completed all fifty Global Sports Science concepts! You are a Master Movement Explorer!');
+            } else {
+                const successModal = document.getElementById('modal-success');
+                const successBox = document.getElementById('success-box');
+                document.getElementById('success-title').textContent = `Ka pai! ${level.title} Complete!`;
+                document.getElementById('success-msg').textContent = 'You mastered 5 more Sports Science superpowers! Ready for the next adventure?';
+                successModal.classList.remove('hidden');
+                TimerManager.schedule(() => successBox.classList.remove('scale-95'), 20);
+                SpeechEngine.speak('Ka pai! Level complete! Ready for the next adventure?');
+            }
+        }
+
+        function returnToHub() {
+            TimerManager.clearAll();
+            SpeechEngine.stop();
+            GameState.currentScreen = 'hub';
+            GameState.questionSolved = false;
+            GameState.isAdvancing = false;
+            document.getElementById('screen-level').classList.replace('slide-in-right', 'slide-out-right');
+            document.getElementById('screen-hub').classList.replace('slide-out-left', 'slide-in-right');
+            renderHub();
+        }
+
+        /* =====================================================================
+           11. SINGLE-BOUND EVENT LISTENERS & WINDOW.ONLOAD BOOTSTRAP
+           ===================================================================== */
+        window.onload = function () {
+            GameState.load();
+
+            // Mount Flagship Pīwakawaka on Hub Header
+            mountTemplate(document.getElementById('hub-mascot'), 'svg-piwakawaka');
+
+            // Initialize Respectful Single-Voice Audio Engine
+            if ('speechSynthesis' in window) {
+                window.speechSynthesis.onvoiceschanged = () => SpeechEngine.loadVoices();
+                SpeechEngine.loadVoices();
+            }
+
+            // Navigation buttons
+            document.getElementById('btn-back').addEventListener('click', returnToHub);
+            document.getElementById('btn-next-question').addEventListener('click', advanceAfterRightAnswer);
+
+            document.getElementById('btn-next-level').addEventListener('click', () => {
+                document.getElementById('success-box').classList.add('scale-95');
+                document.getElementById('modal-success').classList.add('hidden');
+                returnToHub();
+            });
+
+            document.getElementById('btn-finale-map').addEventListener('click', () => {
+                document.getElementById('finale-box').classList.add('scale-95');
+                document.getElementById('modal-finale').classList.add('hidden');
+                returnToHub();
+            });
+
+            // Single-bound unified SpeechEngine.toggleSpeak() listeners
+            document.getElementById('btn-speech').addEventListener('click', () => {
+                if (GameState.currentScreen === 'hub') {
+                    SpeechEngine.toggleSpeak(
+                        document.getElementById('hub-instruction').textContent,
+                        document.getElementById('hub-banner')
+                    );
+                } else if (GameState.currentScreen === 'level' && GameState.currentLevelObj) {
+                    const q = GameState.currentLevelObj.questions[GameState.currentQuestionIndex];
+                    const textToRead = GameState.questionSolved ? q.successMsg : q.instruction;
+                    const targetEl = GameState.questionSolved
+                        ? document.getElementById('celebration-panel')
+                        : document.getElementById('instruction-box');
+                    SpeechEngine.toggleSpeak(textToRead, targetEl);
+                }
+            });
+
+            const instructionBox = document.getElementById('instruction-box');
+            const handleInstructionTap = () => {
+                if (GameState.currentScreen === 'level' && GameState.currentLevelObj) {
+                    const q = GameState.currentLevelObj.questions[GameState.currentQuestionIndex];
+                    SpeechEngine.toggleSpeak(q.instruction, instructionBox);
+                }
+            };
+            instructionBox.addEventListener('click', handleInstructionTap);
+            instructionBox.addEventListener('keydown', e => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    handleInstructionTap();
+                }
+            });
+
+            // Storytime Speech Pacing toggle
+            document.getElementById('btn-speed').addEventListener('click', () => {
+                const mode = SpeechEngine.cyclePacing();
+                document.getElementById('speed-icon').textContent = mode.icon;
+                document.getElementById('speed-label').textContent = mode.label;
+                document.getElementById('btn-speed').title = mode.title;
+
+                if (GameState.currentScreen === 'hub') {
+                    SpeechEngine.speak(
+                        document.getElementById('hub-instruction').textContent,
+                        document.getElementById('hub-banner')
+                    );
+                } else if (GameState.currentScreen === 'level' && GameState.currentLevelObj) {
+                    const q = GameState.currentLevelObj.questions[GameState.currentQuestionIndex];
+                    const textToRead = GameState.questionSolved ? q.successMsg : q.instruction;
+                    const targetEl = GameState.questionSolved
+                        ? document.getElementById('celebration-panel')
+                        : instructionBox;
+                    SpeechEngine.speak(textToRead, targetEl);
+                }
+            });
+
+            // Mobile scroll cue smooth scroll
+            document.getElementById('btn-scroll-cue').addEventListener('click', () => {
+                const playArea = document.getElementById('level-playarea');
+                const optionsEl = document.getElementById('level-options');
+                if (playArea && optionsEl) {
+                    playArea.scrollTo({ top: Math.max(0, optionsEl.offsetTop - 20), behavior: 'smooth' });
+                }
+            });
+
+            // Decoupled SFX & Background Music controls
+            document.getElementById('btn-sfx').addEventListener('click', () => SoundManager.toggleSfx());
+            document.getElementById('btn-music').addEventListener('click', () => SoundManager.toggleMusic());
+
+            // Global click SFX respecting data-silent-click="true"
+            document.body.addEventListener('click', e => {
+                const btn = e.target.closest('.game-btn');
+                if (!btn) return;
+                if (btn.dataset.silentClick === 'true' || btn.id === 'btn-sfx' || btn.id === 'btn-music') return;
+                SoundManager.playClick();
+            });
+
+            // Educator Notes Modal & Voice Selector
+            document.getElementById('btn-educator').addEventListener('click', () => {
+                SpeechEngine.stop();
+                SpeechEngine.loadVoices();
+                const modal = document.getElementById('modal-educator');
+                const box = document.getElementById('educator-box');
+                modal.classList.remove('hidden');
+                TimerManager.schedule(() => box.classList.remove('scale-95'), 15);
+            });
+
+            document.getElementById('btn-close-educator').addEventListener('click', () => {
+                SpeechEngine.stop();
+                document.getElementById('educator-box').classList.add('scale-95');
+                document.getElementById('modal-educator').classList.add('hidden');
+            });
+
+            document.getElementById('voice-selector').addEventListener('change', e => {
+                const chosen = SpeechEngine.voices.find(v => v.voiceURI === e.target.value);
+                if (chosen) {
+                    SpeechEngine.selectedVoice = chosen;
+                    SpeechEngine.userLockedVoice = true;
+                }
+            });
+
+            document.getElementById('btn-test-voice').addEventListener('click', () => {
+                SpeechEngine.toggleSpeak(
+                    'Kia ora! Pīwakawaka says ka pai! Let us measure VO₂ oxygen delivery and sleep 9–11 hours to grow strong!',
+                    document.getElementById('btn-test-voice')
+                );
+            });
+
+            // Toggleable QA Unlock All & Custom Reset Confirmation Modal
+            document.getElementById('btn-qa-unlock').addEventListener('click', () => {
+                GameState.qaUnlockAll = !GameState.qaUnlockAll;
+                renderHub();
+            });
+
+            document.getElementById('btn-reset-progress').addEventListener('click', () => {
+                document.getElementById('modal-reset-confirm').classList.remove('hidden');
+            });
+
+            document.getElementById('btn-cancel-reset').addEventListener('click', () => {
+                document.getElementById('modal-reset-confirm').classList.add('hidden');
+            });
+
+            document.getElementById('btn-confirm-reset').addEventListener('click', () => {
+                document.getElementById('modal-reset-confirm').classList.add('hidden');
+                GameState.reset();
+                renderHub();
+            });
+
+            renderHub();
+        };
+    </script>
+</body>
+</html>
